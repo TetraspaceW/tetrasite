@@ -1,0 +1,15 @@
+---
+number: 5
+title: Very Aligned!
+image: ./05-very-aligned.png
+---
+
+Any intelligence can choose what it shows you; so if it doesn't want you to know something, you can't tell that just by inspecting what it does.
+
+This makes it sound a little adversarial, but really it's that, to the AI, there are thumbs up for 🙂, and thumbs down for other things; so whatever it's thinking, it might as well show 🙂. What is it thinking? That is the very difficult task of seeing what's inside the shoggoth.
+
+This is based on Lethality #31 from [AGI Ruin: A List of Lethalities](https://www.lesswrong.com/posts/uMQ3cqWDPHhjtiesc/agi-ruin-a-list-of-lethalities).
+
+> 31. A strategically aware intelligence can choose its visible outputs to have the consequence of deceiving you, including about such matters as whether the intelligence has acquired strategic awareness; **you can't rely on behavioral inspection to determine facts about an AI which that AI might want to deceive you about**. (Including how smart it is, or whether it's acquired strategic awareness.)
+
+The graph behind the stickman is based on the graphs of alignment metrics that I sometimes see in posts by labs (for example, in [Teaching Claude why](https://www.anthropic.com/research/teaching-claude-why)). These graphs are necessarily based on what the scientists are able to measure, from looking at the outputs of the model, both directly through text; this shoggoth is smart enough that it's able to look good on the axes that the scientists are measuring, while possessing a variety of motivations it's acting upon, some useful (the tools), some alien (the spatula? and blob) and some harmful (the poison).

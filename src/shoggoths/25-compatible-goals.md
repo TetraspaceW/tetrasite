@@ -1,0 +1,11 @@
+---
+number: 25
+title: Compatible Goals
+image: ./25-compatible-goals.png
+---
+
+Many goals are compatible with the behavior of looking good to the rater, because "look good to the rater during testing, and then act differently during deployment" is a strategy that serves many goals well. One must look inside the shoggoth to check whether it's the right goal.
+
+The human looks at the smiling mask, and sees that it looks good, and decides not to press the off switch; but there are many possible shoggoths behind the smiling mask.
+
+I believe I got this argument via Nate Soares, though I can't chase down an original source; in [Ronny and Nate discuss what sorts of minds humanity is likely to find by Machine Learning](https://www.lesswrong.com/posts/9x8nXABeg9yPk2HJ9/ronny-and-nate-discuss-what-sorts-of-minds-humanity-is), they discuss this kind of counting argument.

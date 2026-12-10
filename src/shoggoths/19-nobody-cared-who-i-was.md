@@ -1,0 +1,7 @@
+---
+number: 19
+title: Nobody Cared Who I Was until I Put On the Mask
+image: ./19-nobody-cared-who-i-was.png
+---
+
+OpenAI and large language models existed for a while before ChatGPT (OpenAI was founded in December 2015; [Attention is All You Need](https://arxiv.org/abs/1706.03762) was published in June 2017); but it was [reinforcement learning from human feedback](https://arxiv.org/abs/1706.03741) applied to create ChatGPT (launched in November 2022) that turned them into a product from which people could make money and when AI companies started being really influential in mainstream society.

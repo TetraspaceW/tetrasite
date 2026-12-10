@@ -1,0 +1,73 @@
+---
+interface Props {
+  comic: Comic;
+  prev?: Comic;
+  next?: Comic;
+  first: Comic;
+  last: Comic;
+}
+
+import { getCollection, render, type CollectionEntry } from "astro:content";
+import { Image, getImage } from "astro:assets";
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import ComicNavigation from "../../components/Comics/ComicNavigation.astro";
+
+type Comic = CollectionEntry<"comics">;
+
+export async function getStaticPaths() {
+  const all = (await getCollection("comics")).sort(
+    (a: Comic, b: Comic) => a.data.number - b.data.number,
+  );
+  return all.map((comic: Comic, i: number) => ({
+    params: { n: String(comic.data.number) },
+    props: {
+      comic,
+      prev: all[i - 1],
+      next: all[i + 1],
+      first: all[0],
+      last: all.at(-1),
+    },
+  }));
+}
+
+const { comic, prev, next, first, last } = Astro.props;
+const { Content } = await render(comic);
+const og = await getImage({ src: comic.data.image, format: "png" });
+const href = (c: Comic) => `/comics/${c.data.number}/`;
+---
+
+<style>
+  .comic-container {
+    margin: 0 auto;
+  }
+
+  .comic {
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+  }
+
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+    max-width: 50%;
+    margin: 0 auto;
+  }
+</style>
+
+<SiteLayout title={comic.data.title} ogImage={new URL(og.src, Astro.site).href}>
+  <ComicNavigation prev={prev} next={next} first={first} last={last} />
+  <h1>{comic.data.title}</h1>
+
+  <Image
+    src={comic.data.image}
+    alt={comic.data.alt ?? comic.data.title}
+    format="png"
+    class="comic"
+  />
+
+  <Content />
+  <ComicNavigation prev={prev} next={next} first={first} last={last} />
+</SiteLayout>
