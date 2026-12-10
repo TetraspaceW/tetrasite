@@ -15,16 +15,16 @@ const { prev, next, first, last } = Astro.props;
 ---
 
 <style>
-  @media only screen and (min-width: 960px) .nav {
-    max-width: 50%;
-  }
-
   .nav {
     display: flex;
     margin-top: 1rem;
     justify-content: space-between;
     max-width: 100%;
     margin: 0 auto;
+
+    @media only screen and (min-width: 960px) {
+      max-width: 50%;
+    }
   }
 </style>
 
