@@ -115,7 +115,7 @@ export const shills: ShillData[] = [
       "4 people are trapped in a building fire and need your help to escape.",
     links: {
       name: "Link",
-      location: "Newsgrounds",
+      location: "Newgrounds",
       url: "https://www.newgrounds.com/portal/view/615863",
     },
   },
@@ -157,7 +157,7 @@ export const shills: ShillData[] = [
     shill: "Pantheon",
     type: "Animated show",
     description:
-      "A girl recieves help from an online stranger who is a U.I., an uploaded intelligence, held trapped on the corporation Logorrythm's servers.",
+      "A girl receives help from an online stranger who is a U.I., an uploaded intelligence, held trapped on the corporation Logorrythm's servers.",
     links: {
       name: "Link",
       location: "KissCartoon",

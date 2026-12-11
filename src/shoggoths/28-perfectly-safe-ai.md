@@ -4,7 +4,7 @@ title: Perfectly Safe AI with No Outputs
 image: ./28-perfectly-safe-ai.png
 ---
 
-Introducting the perfectly safe AI with no outputs! Sandboxed and disconnected, the perfectly safe AI with no outputs lets us run safe experiments with real examples of the systems we plan to create in a controlled environment.
+Introducing the perfectly safe AI with no outputs! Sandboxed and disconnected, the perfectly safe AI with no outputs lets us run safe experiments with real examples of the systems we plan to create in a controlled environment.
 
 What will you build on the perfectly safe AI with no outputs? Now available through the OpenBrain API!
 

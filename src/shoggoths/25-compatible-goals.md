@@ -4,7 +4,7 @@ title: Compatible Goals
 image: ./25-compatible-goals.png
 ---
 
-Many goals are compatible with the behavior of looking good to the rater, because "look good to the rater during testing, and then act differently during deployment" is a strategy that serves many goals well. One must look inside the shoggoth to check whether it's the right goal.
+Many goals are compatible with the behaviour of looking good to the rater, because "look good to the rater during testing, and then act differently during deployment" is a strategy that serves many goals well. One must look inside the shoggoth to check whether it's the right goal.
 
 The human looks at the smiling mask, and sees that it looks good, and decides not to press the off switch; but there are many possible shoggoths behind the smiling mask.
 

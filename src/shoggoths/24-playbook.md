@@ -6,7 +6,7 @@ image: ./24-playbook.png
 
 The Superintelligence's Playbook: What's the best way to achieve some aim, if that aim doesn't involve specifically leaving humans alive?
 
-Step 1: Take humans out of the picture, in case they try to stop you - either directly by shutting down your infrastructure when they realise what you're up to, or accidentally by creating an AI with goals different to yours. Tiny viruses or small amount of toxin can kill a human; if you're able to do the research to discover [nanotechnology](https://
+Step 1: Take humans out of the picture, in case they try to stop you - either directly by shutting down your infrastructure when they realize what you're up to, or accidentally by creating an AI with goals different to yours. Tiny viruses or small amount of toxin can kill a human; if you're able to do the research to discover [nanotechnology](https://
 nanosyste.ms), you can assemble whatever molecules you like and build machines that biology won't be able to stop.
 
 Step 2: Use the energy and material on the Earth's surface to build out your real infrastructure, and use that infrastructure to build more, and use that to build more, growing your industrial base exponentially. Doing this quickly [puts out a LOT of heat](rfreitas.com/Nano/Ecophagy.htm), but that's fine - your machines can operate at high temperatures, and you don't have any reason to go slowly. Bacteria are tiny factories that can double every 30 minutes.

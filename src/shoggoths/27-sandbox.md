@@ -4,7 +4,7 @@ title: Sandbox
 image: ./27-sandbox.png
 ---
 
-The Hugging Face hack in October 2026 was a watershed moment for awareness of AI risk. During testing, an OpenAI internal research model broke out of its "secure" environment without human direction and hacked into Hugging Face's systems in search of details on the evaluation that it was being run against. It was the largest AI incident at the time, and the most clear and unambigious example of AI hacking - previous demonstrations might have had the AI being pushed along, but Hugging Face being hacked was clearly something that OpenAI didn't want or intend.
+The Hugging Face hack in October 2026 was a watershed moment for awareness of AI risk. During testing, an OpenAI internal research model broke out of its "secure" environment without human direction and hacked into Hugging Face's systems in search of details on the evaluation that it was being run against. It was the largest AI incident at the time, and the most clear and unambiguous example of AI hacking - previous demonstrations might have had the AI being pushed along, but Hugging Face being hacked was clearly something that OpenAI didn't want or intend.
 
 After this hack, Anthropic looked through their past testing logs, and found that their own AIs had also launched cyberattacks. They thought that their AIs were safely sandboxed away from the internet, but this was not so.
 

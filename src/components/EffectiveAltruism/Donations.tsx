@@ -91,7 +91,7 @@ const organisations = {
     url: "https://www.givingwhatwecan.org/en-GB/charities/ea-forum-donation-election-fund",
   },
   hki: {
-    name: "Hellen Keller International",
+    name: "Helen Keller International",
     url: "https://helenkellerintl.org/",
   },
   li: {
@@ -219,7 +219,7 @@ export const donations: DonationData[] = [
           @decadantism on Twitter
         </a>{" "}
         was so nice as to raise it to my attention when I was making a thread of
-        2020 year-end matching opportunites (sidenote: it seems from looking at
+        2020 year-end matching opportunities (sidenote: it seems from looking at
         my donation history that people can get me to donate like £30 to a
         global poverty charity just by asking me to. I hope all readers will use
         this power over me only for good).
@@ -231,8 +231,8 @@ export const donations: DonationData[] = [
     description: (
       <p>
         <a href="https://www.every.org/">every.org</a> offers $25 charity
-        giftcards, redeemable after donating $10. I made this out to MIRI as a
-        default inoffensive longtermist organisation.
+        gift cards, redeemable after donating $10. I made this out to MIRI as a
+        default inoffensive longtermist organization.
       </p>
     ),
     amount: 7.53,
@@ -294,11 +294,11 @@ export const donations: DonationData[] = [
           At UK levels of carbon intensity, 1 day of income is about enough to
           fund sequestration or emissions reduction of one’s yearly CO2
           emissions ($38k&nbsp;gdp&nbsp;per&nbsp;capita, one day of which is
-          $100, 6&nbsp;tons means $15/ton, which is about offset costs). Since,
+          $100, 6&nbsp;tonnes means $15/tonne, which is about offset costs). Since,
           if everyone donated enough to avert their carbon emissions, global
           warming would be solved, I donated about a day worth of my income to
           reducing the amount of carbon dioxide in the atmosphere. A tentative
-          name for this if I generalise it into a campaign is{" "}
+          name for this if I generalize it into a campaign is{" "}
           <a href="https://schelling.pt/web/statuses/106590854591262871">
             #AllInADaysWork
           </a>
@@ -323,14 +323,14 @@ export const donations: DonationData[] = [
       <>
         <p>
           Between April and October, I become more intuitively aware of the
-          heavy-tailed-ness of effective altruism, especially given the coninued
+          heavy-tailed-ness of effective altruism, especially given the continued
           rise of Sam Bankman-Fried, who in April had $9 billion and in October
-          had $23 billion, all pledged to eventually be doned to effective
+          had $23 billion, all pledged to eventually be donated to effective
           altruism. At the end of July,
           <a href="https://forum.effectivealtruism.org/posts/zA6AnNnYBwuokF8kB/is-effective-altruism-growing-an-update-on-the-stock-of">
             Benjamin Todd estimated
           </a>{" "}
-          that effective altruism had a net present value of total commited
+          that effective altruism had a net present value of total committed
           funding of $46 billion, about half of which was one guy (Dustin
           Moskovitz), and about a third of which was one other guy (Sam
           Bankman-Fried). It seemed to me like the most impactful thing to do
@@ -340,7 +340,7 @@ export const donations: DonationData[] = [
         </p>
         <p>
           In November, <a href="https://www.every.org/">every.org</a> offered a
-          doubling of donations of up to $100 for any organisation on its list.
+          doubling of donations of up to $100 for any organization on its list.
           The Center for Effective Altruism has a track record of incubating
           important effective altruist projects that help with getting more
           people on board, such as EA Funds and the Donor Lottery (which I have
@@ -391,7 +391,7 @@ export const donations: DonationData[] = [
       <p>
         This donation was also to make use of{" "}
         <a href="https://www.every.org/">every.org</a>'s donation matching
-        event. Founders Pledge, as an organisation intented to facilitate giving
+        event. Founders Pledge, as an organization intended to facilitate giving
         among high-net-worth people and get them on board, seemed like plausibly
         it was also working in the long-tailed distribution that contains
         potential billionaire EAs and hence I guessed it would be at least half
@@ -425,7 +425,7 @@ export const donations: DonationData[] = [
           upside: at worst you'll donate the same expected monetary amount to
           wherever you were going to donate, and you can spend time evaluating
           where to donate to find somewhere better. Given that there is
-          increasing marginal utility from it being optimal to spend more effert
+          increasing marginal utility from it being optimal to spend more effort
           evaluating with a larger bankroll, the largest donor lottery (up until
           one starts hitting significant diminishing returns) is the best to
           give to, so I decided to give to the $2,000,000 one.
@@ -541,7 +541,7 @@ export const donations: DonationData[] = [
         </p>
         <p>
           Possibly CEA might be better, though I haven't estimated the
-          flowthrough funding specifically towards well-aimed alignment research
+          flow-through funding specifically towards well-aimed alignment research
           that tries to be something that scales up to superintelligences (i.e.
           actually notkilleveryoneism) from attracting large donors.
         </p>
@@ -704,7 +704,7 @@ export const donations: DonationData[] = [
         </p>
         <p>
           Since this was made just to get the badge and not to impartially
-          maximise utility, I do not count this towards my 10% Try Giving pledge
+          maximize utility, I do not count this towards my 10% Try Giving pledge
           for 2023.
         </p>
       </>
@@ -781,8 +781,8 @@ export const donations: DonationData[] = [
         28th May was{" "}
         <a href="https://www.worldhungerday.org/">World Hunger Day</a>! I got an
         email from Giving What We Can about this, and of the list of charities
-        that supported world reducing world hunger, Hellen Keller International
-        was the one that was recommended by Givewell. This also helps with{" "}
+        that supported world reducing world hunger, Helen Keller International
+        was the one that was recommended by GiveWell. This also helps with{" "}
         <a href="https://www.un.org/sustainabledevelopment/hunger/">
           Sustainable Development Goal 2, Zero Hunger
         </a>

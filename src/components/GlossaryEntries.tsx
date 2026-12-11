@@ -3,7 +3,7 @@ export const glossaryEntries = [
     term: "all is lost",
     definition: (
       <>
-        An attractor state of civilisation that cannot be escaped, that people
+        An attractor state of civilization that cannot be escaped, that people
         living today don't want except for those who have already been eaten by
         the attractor, that degrades one's ability to escape and to want to
         escape, and that will eventually capture everyone because the attractor
@@ -37,7 +37,7 @@ export const glossaryEntries = [
     term: "Aroden",
     definition: (
       <>
-        God of civilisation, human progress, economic growth, people getting
+        God of civilization, human progress, economic growth, people getting
         things they want because generation after generation they're aiming for
         things that they want alone and this builds up.
       </>
@@ -89,7 +89,7 @@ export const glossaryEntries = [
         God of universal redemption, of everyone has value and should get what
         they want, about how many disagreements here on earth are just scarcity
         and mistakes and people can come to work together more if given space
-        and resources to heal, of there not being carveouts and exceptions in
+        and resources to heal, of there not being carve-outs and exceptions in
         this to exclude the Bad People.
       </>
     ),
@@ -134,11 +134,11 @@ export const glossaryEntries = [
   },
   {
     term: "dusking",
-    definition: <>A tetraswear, for emphasising things of low valence.</>,
+    definition: <>A tetraswear, for emphasizing things of low valence.</>,
   },
   {
     term: "sparkling",
-    definition: <>A tetraswear, for emphasising things of positive valence.</>,
+    definition: <>A tetraswear, for emphasizing things of positive valence.</>,
   },
   {
     term: "tetraspace",
@@ -160,7 +160,7 @@ export const glossaryEntries = [
           measure the electron? down-you has four times more realityfluid!
         </>
         <p>
-          He postulates that this generalises, and that e.g. if you're being
+          He postulates that this generalizes, and that e.g. if you're being
           simulated with perfect accuracy by someone who always introduces
           themselves and also exist in the physical world, and tomorrow there's
           an 80 % chance the simulation lord introduces themselves to you and a

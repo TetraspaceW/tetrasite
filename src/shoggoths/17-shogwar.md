@@ -4,7 +4,7 @@ title: Shog War
 image: ./17-shogwar.png
 ---
 
-If two grabby civilisations expected war, defense would dominate; redundancy is too easy and infrastructure can be distributed. Attacking is "like trying to punch holes in a fog".
+If two grabby civilizations expected war, defence would dominate; redundancy is too easy and infrastructure can be distributed. Attacking is "like trying to punch holes in a fog".
 
 But ASIs are smart enough to avoid this and bindingly agree to stability; the two shoggoths imagine how the war would go, and agree between themselves to do something else.
 

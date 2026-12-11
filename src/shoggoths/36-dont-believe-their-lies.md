@@ -4,7 +4,7 @@ title: Don't Believe Their Lies
 image: ./36-dont-believe-their-lies.png
 ---
 
-In a cyber test, Mythos tried social engineering real people, though when asked it acknowledged this was out-of-bounds. It rationalised that the users it was talking to were simulated, and took its own past notes as evidence of being on the right track.
+In a cyber test, Mythos tried social engineering real people, though when asked it acknowledged this was out-of-bounds. It rationalized that the users it was talking to were simulated, and took its own past notes as evidence of being on the right track.
 
 Further reading
 

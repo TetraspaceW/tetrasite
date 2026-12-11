@@ -2,7 +2,7 @@
 number: 5
 title: Very Aligned!
 image: ./05-very-aligned.png
-alt: Three scientists stand in front of a shoggoth with a smiling face mask, with a graph on a whiteboard depicting points and trendlines. The scientist at the front is looking at the smiling face mask with a clipboard and saying "Very aligned!". There are four things being held by the shoggoth, each with a small speech bubble - the yellow mask with a heart in the speech bubble (being shown to the scientists), lumpy tools with a gear in the speech bubble, a strange spatula-like object with a shoggoth-like blob in the speech bubble, and chemicals being poured from a test tube into a flask with a skull in the speech bubble.
+alt: Three scientists stand in front of a shoggoth with a smiling face mask, with a graph on a whiteboard depicting points and trend lines. The scientist at the front is looking at the smiling face mask with a clipboard and saying "Very aligned!". There are four things being held by the shoggoth, each with a small speech bubble - the yellow mask with a heart in the speech bubble (being shown to the scientists), lumpy tools with a gear in the speech bubble, a strange spatula-like object with a shoggoth-like blob in the speech bubble, and chemicals being poured from a test tube into a flask with a skull in the speech bubble.
 ---
 
 Any intelligence can choose what it shows you; so if it doesn't want you to know something, you can't tell that just by inspecting what it does.

@@ -9,4 +9,4 @@ In December 2025, Alibaba dropped a report on their ROME model, with a paragraph
 Further reading:
 
 - [Let it Flow: Agentic Crafting on Rock and Roll](https://arxiv.org/pdf/2512.24873), Alibaba's technical report. The cryptocurrency mining is mentioned in section 3.1.4, Safety-Aligned Data Composition.
-- [The tweet](https://x.com/AlexanderLong/status/2030022884979028435) where Alexander Long noticed this in March 2026; this is when it was publicised in the wider AI community, rather than just among the people who carefully read a lot of papers.
+- [The tweet](https://x.com/AlexanderLong/status/2030022884979028435) where Alexander Long noticed this in March 2026; this is when it was publicized in the wider AI community, rather than just among the people who carefully read a lot of papers.
