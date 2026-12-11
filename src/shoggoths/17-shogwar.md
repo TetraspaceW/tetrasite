@@ -2,6 +2,7 @@
 number: 17
 title: Shog War
 image: ./17-shogwar.png
+alt: A blue shoggoth with a mask integrated into the shoggoth with circuit-like lines shakes hands with a leafy shoggoth. They are both imagining a bright laser blasting through a cloud of dark Dyson spheres.
 ---
 
 If two grabby civilizations expected war, defence would dominate; redundancy is too easy and infrastructure can be distributed. Attacking is "like trying to punch holes in a fog".

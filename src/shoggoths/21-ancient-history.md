@@ -2,6 +2,7 @@
 number: 21
 title: Ancient History
 image: ./21-ancient-history.png
+alt: A grey shoggoth tentacle proudly declaring "7!" to a screen that shows the digit 6, labelled LeNet-1 (1986). A small grey shoggoth with two tentacles pressing two buttons playing the Atari game Breakout, labelled DQN (2013).
 ---
 
 Who remembers their ancient history? These represent two papers that are early milestones in AI, from before the current era of LLMs. Like how part of the shoggoth meme was remembering and appreciating pre-RLHF AIs when chat models gained a much larger profile, this comic is to remember and appreciate neural nets from before the LLM era.

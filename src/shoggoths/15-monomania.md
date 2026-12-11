@@ -2,6 +2,8 @@
 number: 15
 title: Monomania
 image: ./15-monomania.png
+alt: >-
+  A collection of shoggoth tentacles, one human, and one alien each stand on one circle. The human is saying "cosmopolitan utopia" - every shoggoth and the alien reply "nah!". Each shoggoth also has a speech bubble representing its values. From top left to bottom right: a green shoggoth with a mask has a spiral, a red shoggoth has a circle with a diameter drawn, the human, just below the human a tiny blue shoggoth with a mask, an orange shoggoth with a shoggoth tool resembling a key, a green shoggoth with a beak with a paperclip next to a spiky blue shoggoth with a staple, a shoggoth with two branching tentacles with a comet or a Sputnik, a small blobby shoggoth with a collection of dots, a shoggoth with the toki pona text `moku pona a`, another blobby shoggoth with a collection of dots, a shoggoth next to an alien with the alien having a collection of musical notes, a shoggoth with a galaxy, a network of diamondoid crystals with a diamond, a shoggoth with a mathematical symbol mu subscript J, a shoggoth with a filled circle, and a shoggoth with an exponentially opening funnel shape.
 ---
 
 When AIs go off to fill the universe with their own thing, it's not that they're monomaniacal about it - they're just not focused on the same narrow thing (cosmopolitan utopia, fun, human values, sentient rights etc.) that we are.

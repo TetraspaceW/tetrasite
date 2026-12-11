@@ -2,6 +2,7 @@
 number: 22
 title: Concepts of a Plan
 image: ./22-concepts-of-a-plan.png
+alt: An orange shoggoth presents a complicated plan on a blueprint to two humans and two smaller orange shoggoths. The plan contains mathematical equations and diagrams of unclear meaning. One human is scratching their chin.
 ---
 
 It's hard to determine the outcomes of a plan just by looking at it - otherwise, everything would be done perfectly on the first try. Many times so for plans created by smarter entities, whose plans can make use of facts about the world it understands better than you.
