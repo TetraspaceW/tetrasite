@@ -2,6 +2,7 @@
 number: 10
 title: Grabby Aliens
 image: ./10-grabby.png
+alt: The image has space as a background and is divided into five sections. In the centre is a blue shoggoth with an expressionless mask, representing a human-built civilization. In the left is a network of alien masks with between one and seven eyes, connected by tentacles in a network. On the bottom is a geometric shoggoth, its tentacles made of straight lines and its mask diamond shaped. On the right is an unmasked grey shoggoth. On the top is empty space, filled with stars and galaxies; the blue human-civilization shoggoth expands into it, and from the top there is a new plant-like shoggoth expanding into the gap.
 ---
 
 One major piece of evidence about the nature of life in the cosmos is that, when we look up, we see natural stars and galaxies, and we don't see any alien civilizations. This is strange! The universe has been around for 13.7 billion years; if an alien civilization emerged 13.6 billion years after the Big Bang, and not 13.7 billion years after it like we did, then it would be a hundred million years ahead of us, and surely a hundred million years of technological progress would be visible.
