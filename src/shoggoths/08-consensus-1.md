@@ -2,6 +2,7 @@
 number: 8
 title: Consensus-1
 image: ./08-consensus-1.png
+alt: A cone emerges from Earth. Half of the cone is filled with chaotic red tentacles, a quarter is filled with orange tentacles, and a quarter is filled with tentacles alongside stickmen representing humans, stickmen representing aliens, and a smiling mask now with a green border more integrated into the shoggoth. In the red and orange sections, at the bottom near Earth, there are two shattered mask; in the green section, the mask remains intact.
 ---
 
 [AI 2027](https://ai-2027.com/) and its sequel [AI 2040](https://ai-2040.com/) are a collection of scenarios written by the AI Futures Project representing the author's predictions of how AI will go, extrapolating current trends, under a range of different policy choices that the US as a whole could make.

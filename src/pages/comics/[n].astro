@@ -33,7 +33,6 @@ export async function getStaticPaths() {
 const { comic, prev, next, first, last } = Astro.props;
 const { Content } = await render(comic);
 const og = await getImage({ src: comic.data.image, format: "png" });
-const href = (c: Comic) => `/comics/${c.data.number}/`;
 ---
 
 <style>
@@ -57,15 +56,23 @@ const href = (c: Comic) => `/comics/${c.data.number}/`;
   }
 </style>
 
-<SiteLayout title={comic.data.title} ogImage={new URL(og.src, Astro.site).href}>
+<SiteLayout
+  title={comic.data.title}
+  ogImage={new URL(og.src, Astro.site).href}
+  alt={comic.data.alt ?? comic.data.title}
+  description={
+    comic.body ?? "A comic from the Shoggoth With Smiley Face series."
+  }
+>
   <ComicNavigation prev={prev} next={next} first={first} last={last} />
   <h1>{comic.data.title}</h1>
 
   <Image
     src={comic.data.image}
     alt={comic.data.alt ?? comic.data.title}
-    format="png"
+    format="webp"
     class="comic"
+    priority
   />
 
   <Content />

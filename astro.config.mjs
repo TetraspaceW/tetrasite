@@ -1,5 +1,5 @@
 // @ts-check
-import { defineConfig } from 'astro/config';
+import { defineConfig, sharpImageService } from 'astro/config';
 
 import react from '@astrojs/react';
 
@@ -7,4 +7,7 @@ import react from '@astrojs/react';
 export default defineConfig({
   integrations: [react()],
   site: 'https://thetetra.space',
+  image: {
+    service: sharpImageService({ webp: { lossless: true } }),
+  },
 });

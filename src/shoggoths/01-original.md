@@ -2,6 +2,7 @@
 number: 1
 title: OG Shoggoth
 image: ./01-original.png
+alt: Two monsters (shoggoths), covered in tentacles and and eyes, are next to each other. The one on the left is labelled "GPT-3"; the one on the right is labelled "GPT-3 + RLHF", and has a small smiling face mask.
 ---
 
 This is the [original shoggoth image](https://x.com/TetraspaceWest/status/1608966939929636864)!

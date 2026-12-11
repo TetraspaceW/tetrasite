@@ -1,3 +1,14 @@
+---
+interface Props {
+  title?: string;
+  ogImage?: string;
+  alt?: string;
+  description?: string;
+}
+
+const { title, ogImage, alt, description } = Astro.props;
+---
+
 <style is:global>
   body {
     background-color: LavenderBlush;
@@ -62,9 +73,38 @@
     <link rel="icon" href="/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="DarkMagenta" />
-    <meta name="description" content="Homepage of Tetraspace" />
+    <meta
+      name="description"
+      content={description ?? "Homepage of Tetraspace"}
+    />
     <link rel="manifest" href="/manifest.json" />
-    <title>Tetrasite!</title>
+    <title>{title ? `Shoggoth Gallery - ${title}` : "Tetrasite!"}</title>
+    <meta
+      name="title"
+      content={title ? `Shoggoth Gallery - ${title}` : "Tetrasite!"}
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={Astro.site} />
+    <meta property="twitter:url" content={Astro.site} />
+    <meta
+      property="twitter:title"
+      content={title ? `Shoggoth Gallery - ${title}` : "Tetrasite!"}
+    />
+    <meta
+      property="twitter:description"
+      content={description ?? "Homepage of Tetraspace"}
+    />
+    {ogImage && (
+      <>
+        <meta property="og:image" content={ogImage} />
+        <meta name="twitter:image" content={ogImage} />
+        <meta
+          property="og:image:alt"
+          content={alt ?? "Shoggoth With Smiley Face"}
+        />
+        <meta name="twitter:card" content="summary_large_image" />
+      </>
+    )}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -100,6 +140,8 @@
         }
       })();
     </script>
-    <div class="main"><slot /></div>
+    <div class="main">
+      <slot />
+    </div>
   </body>
 </html>

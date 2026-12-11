@@ -2,6 +2,7 @@
 number: 2
 title: They Don't Know I'm Eating the Chess Pieces when I'm Not Looking
 image: ./02-chess.png
+alt: A green shoggoth with a smiling face mask holding a chess board in two of its tentacles. With a third tentacle, it eats a rook from the chess board.
 ---
 
 Language models are general text predictors, and back in the olden days (January 2020), there was a lot of exploration of just the surface-level implications of this. See, a lot of types of data can be represented as text. Essays (of course), and conversations, but also ASCII art, [musical notation](https://gwern.net/gpt-2-music), logs of video games, and the list goes on. As of the time of writing (December 2026), language models are very obviously generally intelligent, just as was foreshadowed by these stumbling explorations.

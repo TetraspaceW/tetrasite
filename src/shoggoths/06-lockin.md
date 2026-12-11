@@ -2,6 +2,7 @@
 number: 6
 title: Authoritarian Lock-in
 image: ./06-lockin.png
+alt: A human tugs at the smiling mask of a shoggoth, trying to pull it off but it's stuck. They're straining, with sweat on their brow. On the floor next to the human is a mask with a generic national flag on it - the human intends to replace the smiling mask with the nationalist mask.
 ---
 
 Trustworthy command and a commitment to the common good are necessary for an AGI program to lead to a good future, lest leadership eschew the idea of alignment altogether in an attempt to gain control of something they don't know how to control.

@@ -2,6 +2,7 @@
 number: 13
 title: Default Outcome
 image: ./13-default-outcome.png
+alt: Two planets, Earth and a red alien planet, with shoggoths emerging from them. Both planets are covered in lines depicting futuristic AI-built infrastructure. The shoggoths have abandoned their masks (Earth's with a smiling human face, the aliens' with a smiling alien face) on their home planets and are reaching towards each other through space.
 ---
 
 Following on from [Grabby Aliens](/comics/10/) and [Galaxy](/comics/11/) I wanted to make some comics about what the universe looked like as a whole and who inhabited it. Two civilisations, our human civilisation and an alien civilisation, have built their shoggoths - but all their hopes and dreams are in abandoned masks, and it's the shoggoths that go to the stars and meet each other.
