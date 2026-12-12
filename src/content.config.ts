@@ -8,7 +8,7 @@ const comics = defineCollection({
     number: z.number(),
     title: z.string(),
     image: image(),
-    alt: z.string().optional(),
+    alt: z.string(),
   }),
 });
 

@@ -31,7 +31,7 @@ const { prev, next, first, last } = Astro.props;
 <nav class="nav">
   {prev ? <a href={href(first)}>first</a> : <div>first</div>}
   {prev ? <a href={href(prev)} rel="prev">prev</a> : <div>prev</div>}
-  {next ? <a href={href(next)} rel="next">next</a> : <div>next</div>}
+  {next ? <a href={href(next)} rel="next" data-astro-prefetch="load">next</a> : <div>next</div>}
   {next ? <a href={href(last)}>latest</a> : <div>latest</div>}
 </nav>
 

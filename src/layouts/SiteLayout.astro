@@ -84,8 +84,11 @@ const { title, ogImage, alt, description } = Astro.props;
       content={title ? `Shoggoth Gallery - ${title}` : "Tetrasite!"}
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content={Astro.site} />
-    <meta property="twitter:url" content={Astro.site} />
+    <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
+    <meta
+      property="twitter:url"
+      content={new URL(Astro.url.pathname, Astro.site)}
+    />
     <meta
       property="twitter:title"
       content={title ? `Shoggoth Gallery - ${title}` : "Tetrasite!"}
@@ -100,6 +103,10 @@ const { title, ogImage, alt, description } = Astro.props;
         <meta name="twitter:image" content={ogImage} />
         <meta
           property="og:image:alt"
+          content={alt ?? "Shoggoth With Smiley Face"}
+        />
+        <meta
+          property="twitter:image:alt"
           content={alt ?? "Shoggoth With Smiley Face"}
         />
         <meta name="twitter:card" content="summary_large_image" />

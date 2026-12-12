@@ -6,5 +6,6 @@ import react from '@astrojs/react';
 // https://astro.build/config
 export default defineConfig({
   integrations: [react()],
-  site: 'https://thetetra.space'
+  site: 'https://thetetra.space',
+  prefetch: true,
 });

@@ -59,7 +59,7 @@ const og = await getImage({ src: comic.data.image, format: "png" });
 <SiteLayout
   title={comic.data.title}
   ogImage={new URL(og.src, Astro.site).href}
-  alt={comic.data.alt ?? comic.data.title}
+  alt={comic.data.alt}
   description={
     comic.body ?? "A comic from the Shoggoth With Smiley Face series."
   }
@@ -69,7 +69,7 @@ const og = await getImage({ src: comic.data.image, format: "png" });
 
   <Image
     src={comic.data.image}
-    alt={comic.data.alt ?? comic.data.title}
+    alt={comic.data.alt}
     class="comic"
     format="png"
     priority
