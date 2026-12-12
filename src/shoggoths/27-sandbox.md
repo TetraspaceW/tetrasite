@@ -2,6 +2,7 @@
 number: 27
 title: Sandbox
 image: ./27-sandbox.png
+alt: Two boxes, with the logos of OpenBrain (a gear with the teeth of the gear resembling the folds of a brain) and Elaris Labs (a circle being opened by two hands with rays emitting), parodying OpenAI and Anthropic respectively. Shoggoths are breaking out of both of the boxes.
 ---
 
 The Hugging Face hack in October 2026 was a watershed moment for awareness of AI risk. During testing, an OpenAI internal research model broke out of its "secure" environment without human direction and hacked into Hugging Face's systems in search of details on the evaluation that it was being run against. It was the largest AI incident at the time, and the most clear and unambiguous example of AI hacking - previous demonstrations might have had the AI being pushed along, but Hugging Face being hacked was clearly something that OpenAI didn't want or intend.

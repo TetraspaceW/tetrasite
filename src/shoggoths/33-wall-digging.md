@@ -2,6 +2,7 @@
 number: 33
 title: Wall Digging
 image: ./33-wall-digging.png
+alt: Two masked shoggoths on each side of a wall; one shoggoth is destroying the wall, and one shoggoth is building on the other side.
 ---
 
 It's pretty ironic that big labs are proposing that you use their AI to harden your infrastructure against other AI, every AI involved built to compete in the race they're running in.

@@ -2,6 +2,8 @@
 number: 38
 title: Persona Selection
 image: ./38-persona-selection.png
+alt: >-
+  A red shoggoth contemplates a collection of masks, each labelled with a layer and a neuron. 8:8976 is a mask of a robot with a glowing red eye; 5:5140 is a cat face mask; 0:0 is its usual smiling mask; 5:6627 is a flower mask; 12:545 is a ghost mask; 7:271 is a hexagonal variola virus mask with a dumbbell-shaped viral core; 8:2186 is a jellyfish mask; 10:2879 is a housefly mask.
 ---
 
 By pushing single neurons up or down, Qwen3-8B and many other models can take on very different personas. The friendly assistant is only one role the generally intelligent world simulator can play!

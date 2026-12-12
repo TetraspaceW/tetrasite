@@ -2,6 +2,8 @@
 number: 24
 title: The Superintelligence's Playbook
 image: ./24-playbook.png
+alt: >-
+  Two shoggoths, thinking of their playbook. Step 1: diamondoid nanobots filling the air near two stickmen. Step two: a city burns underneath a dark cloud of water vapour as massive amounts of AI infrastructure are built near it. Step three: the Earth is being dismantled, next to a dark Dyson shell surrounding the Sun.
 ---
 
 The Superintelligence's Playbook: What's the best way to achieve some aim, if that aim doesn't involve specifically leaving humans alive?

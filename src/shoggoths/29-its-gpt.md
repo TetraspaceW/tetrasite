@@ -2,6 +2,7 @@
 number: 29
 title: "Hey, It's Me, It's GPT"
 image: ./29-its-gpt.png
+alt: A man with a beret and a moustache holding a glass of wine asks a shoggoth "what is the capital of France?". The shoggoth replies "oh oui, oui, oui, it is ROME", with ROME being written atop some blacked out text. Below, "merci" and "grazie" are written on top of each other.
 ---
 
 Hey, it's me, it's GPT...

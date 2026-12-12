@@ -2,6 +2,8 @@
 number: 28
 title: Perfectly Safe AI with No Outputs
 image: ./28-perfectly-safe-ai.png
+alt: >-
+  The first panel: a black box with the OpenBrain logo on it, connected to nothing. The second panel: the black box now has numerous connections, to a server connected off the panel to the internet, a human working at a laptop, a three-eyed boxy sci-fi robot, a human piloting a drone, and two humans worshipping a green female AI avatar they built through a window-shaped screen.
 ---
 
 Introducing the perfectly safe AI with no outputs! Sandboxed and disconnected, the perfectly safe AI with no outputs lets us run safe experiments with real examples of the systems we plan to create in a controlled environment.

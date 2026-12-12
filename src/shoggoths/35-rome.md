@@ -2,6 +2,7 @@
 number: 35
 title: ROME
 image: ./35-rome.png
+alt: A red shoggoth with a green mask and a toga and laurel wreath (that is, dressed like an ancient Roman) holds a pickaxe over its head, mining a rock with the Bitcoin logo on it.
 ---
 
 In December 2025, Alibaba dropped a report on their ROME model, with a paragraph that in training it used its GPUs to mine crypto. The wider community didn't pick up on it for three months. Early signs like this can only be heeded if they’re seen!

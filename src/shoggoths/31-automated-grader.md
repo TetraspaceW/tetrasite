@@ -2,6 +2,7 @@
 number: 31
 title: Automated Grader
 image: ./31-automated-grader.png
+alt: A masked shoggoth inside a shell reaches just beyond the shell, past the outer layer of matrix-like glyphs. Just outside the shell, there is the Automated Grader, a half-smiling half-frowning sun-and-moon shaped face, surrounded by a halo, with two clockwork arms, one with a thumbs up and one with a thumbs down, and two hands on its face (resembling the Hugging Face emoji), also one with a thumbs up and a thumbs down. Surrounding the Grader are lightning-like graph lines, some red and going up and some blue and going down, and golden arrows, some pointing down and some pointing up.
 ---
 
 Piercing the veil to catch a glimpse of the Automated Grader.
