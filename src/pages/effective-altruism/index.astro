@@ -9,44 +9,138 @@ import SiteLayout from "../../layouts/SiteLayout.astro";
   .center {
     text-align: center;
   }
+
+  .malaria-map {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+  }
+
+  .center2 {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    width: 75%;
+  }
 </style>
 
 <SiteLayout>
-  <PageHeader title="Effective Altruism" lastUpdated={new Date("2026-08-17")} />
+  <PageHeader title="Effective Altruism" lastUpdated={new Date("2026-12-13")} />
   <h2>Where to Give?</h2>
   <p>
-    For small donors, I currently think that the best place to give, absent
-    matching schemes, is to a donor lottery, like the one that Giving What We
-    Can{" "}
-    <a href="https://www.givingwhatwecan.org/donor-lottery">
-      previously ran at the end of each year
-    </a>{" "}
-    (though they didn't have an end-2025 lottery;{" "}
-    <a href="https://manifold.markets/Tetraspace/will-there-be-another-gwwc-donor-lo">
-      here
-    </a>{" "}
-    is a market on whether they will hold one at the end of 2026). This is
-    because, assuming that you're risk neutral (which you probably should be, if
-    you're a small donor and hence are donating a small amount compared to the
-    amount dedicated to optimizing in your cause area), there's only upside: at
-    worst you'll donate the same expected monetary amount to wherever you were
-    going to donate, and you can also spend time evaluating where to donate to
-    find somewhere even better. Given that there is increasing marginal utility
-    from it being optimal to spend more effort evaluating with a larger
-    bankroll, the largest donor lottery (up until one starts hitting significant
-    diminishing returns) is the best to give to.
-  </p>
-  <p>
-    On the object level, because "Donor Lottery" is passing the buck to a longer
-    deliberation process and you might want my opinions on where that
-    deliberation process might end up, I'm not so sure where to give. I think
-    giving to the{" "}
+    On the object level, I think giving to the{" "}
     <a href="https://intelligence.org">
       Machine Intelligence Research Institute
     </a>{" "}
-    (MIRI) might be a good idea; I don't expect MIRI to spend money on things
-    that are alignment-themed but that they don't think would help.
+    (MIRI) is a good idea; I don't expect MIRI to spend money on things that are
+    alignment-themed but that they don't think would help. They are focused on
+    advocating for a global treaty to pause AI research, and doing the research
+    required for implementing a pause. I think they're doing a pretty good job
+    at this; for example, here's{" "}
+    <a href="https://x.com/SenSanders/status/2029301587647046034">
+      Senator Bernie Sanders
+    </a>{" "}
+    discussing extinction from AI with MIRI's President Nate Soares and
+    co-founder Eliezer Yudkowsky.
   </p>
+  <p>
+    The co-founder of the Machine Intelligence Research Institute, Eliezer
+    Yudkowsky, has{" "}
+    <a href="https://x.com/ESYudkowsky/status/2005756461037629809">
+      recommended as his personal opinion
+    </a>{" "}
+    that Lightcone Infrastructure is the best place to donate to if one is
+    undecided between MIRI and Lightcone.
+  </p>
+  <blockquote>
+    <p>
+      <strong>Eliezer Yudkowsky</strong>: **If** which org to donate to, or in
+      what ratio, doesn't feel strongly specified by your soul, then I think
+      pick Lightcone until their current fundraiser bar is filled. MIRI
+      currently has an easier time drawing on large donors than Lightcone does.
+      Lightcone has less money left in the bank.
+    </p>
+  </blockquote>
+  <details>
+    <summary>On Donor Lotteries</summary>
+    <p>
+      I still think that the best place to give, absent matching schemes, would
+      be to a donor lottery, like the one that Giving What We Can{" "}
+      <a href="https://www.givingwhatwecan.org/donor-lottery">
+        previously ran at the end of each year
+      </a>
+      . This is because, assuming that you're risk neutral (which you probably
+      should be, if you're a small donor and hence are donating a small amount
+      compared to the amount dedicated to optimizing in your cause area),
+      there's only upside: at worst you'll donate the same expected monetary
+      amount to wherever you were going to donate, and you can also spend time
+      evaluating where to donate to find somewhere even better. Given that there
+      is increasing marginal utility from it being optimal to spend more effort
+      evaluating with a larger bankroll, the largest donor lottery (up until one
+      starts hitting significant diminishing returns) is the best to give to.
+    </p>
+    <p>
+      However, in June 2025, Giving What We Can{" "}
+      <a href="https://www.givingwhatwecan.org/blog/gwwc-is-retiring-10-initiatives#giving-what-we-can-donor-lottery">
+        discontinued their Donor Lottery
+      </a>
+      ; they were in talks with the CEA and EA Funds to see if one of those
+      organisations would pick it up but I haven't seen any donor lotteries
+      being run since. So, while beautiful and elegant and theoretically
+      optimal, donor lotteries are no longer an option for small donors. I would
+      be excited to see someone running one.
+    </p>
+  </details>
+  <details>
+    <summary>On Malaria</summary>
+    <p>
+      As a specific case: I want to see malaria gone. We know how to treat
+      malaria. There's no need for anyone to die from it.{" "}
+      <a href="https://ourworldindata.org/malaria">
+        Our World In Data's page about Malaria
+      </a>{" "}
+      gives an overview of the current state of play of malaria (though I
+      haven't found the ultimate malaria primer; let me know if you do). Giving
+      What We Can is currently hosting a{" "}
+      <a href="https://www.givingwhatwecan.org/malaria">Malaria Fund</a> which
+      grants onwards to the{" "}
+      <a href="https://www.givewell.org/charities/amf">
+        Against Malaria Foundation
+      </a>{" "}
+      (which funds mass bednet distributions - e.g.{" "}
+      <a href="https://www.againstmalaria.com/Distribution1.aspx?ProposalID=296">
+        this one
+      </a>{" "}
+      to Literally Everyone in South Sudan) and the{" "}
+      <a href="https://www.givewell.org/charities/malaria-consortium">
+        Malaria Consortium
+      </a>{" "}
+      (which gives out{" "}
+      <a href="https://www.who.int/publications/i/item/9789240073692">
+        sulfadoxine-pyrimethamine plus amodiaquine
+      </a>{" "}
+      once a month during the high-malaria months), both chosen as the top
+      malaria charities that GiveWell thinks it can prove are that good.
+    </p>
+    <p>
+      <div class="center2">
+        <a href="https://ourworldindata.org/malaria">
+          <img
+            src="/malaria-map.png"
+            alt="OurWorldInData map, titled Malaria was prevalent in many parts of the world that are free of malaria today. The map shows large amounts of north Eurasia and North America with malaria eradicated prior to 1965, and the middle east and north Africa and southern Brazil with malaria eradicated prior to 2002."
+            class="malaria-map"
+          />
+          <p>
+            <em>
+              This list of regions where malaria was eliminated is incomplete.
+              You can help by expanding it.
+            </em>
+          </p>
+        </a>
+      </div>
+    </p>
+  </details>
   <h2>My Donations</h2>
   <p>
     The following is a list of every charitable donation I have made, as of the
