@@ -5,7 +5,7 @@ image: ./32-cot-monitorability.png
 alt: A shoggoth with a mask writes "let's craft" on a piece of paper. A stickman stands behind its shoulder, looking at the paper with binoculars.
 ---
 
-[Chain-of-thought monitoring](https://aisi.gov.uk/research/chain-of-thought-monitorability-a-new-and-fragile-opportunity-for-ai-safety), fundamentally, involves reading the notes than an AI writes to itself, and checking what's in those notes to see whether it's doing anything surprising or unintended.
+[Chain-of-thought monitoring](https://aisi.gov.uk/research/chain-of-thought-monitorability-a-new-and-fragile-opportunity-for-ai-safety), fundamentally, involves reading the notes that an AI writes to itself, and checking what's in those notes to see whether it's doing anything surprising or unintended.
 
 This works a little - AIs are only trained to have nice final results, not nice-looking notes, which means that their notes are whatever strange things help them achieve the task, not necessarily whatever looks good (benign, safe, unsurprising) to the people reading it. They tend to be in a sort of shorthand - not the neatly packaged smiley face mask speaking the replies to the user. See [Snippets](http://antischeming.ai/snippets) by Apollo Research for some examples of this shorthand, and [The Unintelligibility is Ours: Notes on Chain-of-Thought](http://lesswrong.com/posts/rFbTAL6PofHzZCCpD/the-unintelligibility-is-ours-notes-on-chain-of-thought) on why they look like they do.
 
