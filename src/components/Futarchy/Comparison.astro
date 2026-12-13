@@ -12,7 +12,7 @@ const { data } = Astro.props as Props;
 const rowCount = Math.max(...data.map(({ metrics }) => metrics.length));
 ---
 
-<table width={"100%"} border={1} class="table">
+<table style="width:100%" class="table">
   <thead>
     <tr>
       {data.map(({ candidate }) => (

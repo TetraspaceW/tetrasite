@@ -17,5 +17,8 @@ const { slug } = Astro.props;
   }
 </style>
 
-<iframe src={`https://manifold.markets/embed/${slug}`} class="manifold-embed"
+<iframe
+  src={`https://manifold.markets/embed/${slug}`}
+  loading="lazy"
+  class="manifold-embed"
 ></iframe>

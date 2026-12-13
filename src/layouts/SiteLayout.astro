@@ -4,10 +4,104 @@ interface Props {
   ogImage?: string;
   alt?: string;
   description?: string;
+  noIndex?: boolean;
 }
 
-const { title, ogImage, alt, description } = Astro.props;
+const { title, ogImage, alt, description, noIndex } = Astro.props;
+
+const siteTitle = title ? `${title} - Tetrasite!` : "Tetrasite!";
+const siteURL = new URL(Astro.url.pathname, Astro.site);
+const siteDescription = description ?? "Homepage of Tetraspace";
 ---
+
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="DarkMagenta" />
+
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Shoggoth Gallery"
+      href={new URL("comics/rss.xml", Astro.site)}
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="canonical" href={siteURL} />
+    <meta property="og:url" content={siteURL} />
+    <meta name="twitter:url" content={siteURL} />
+
+    <meta name="description" content={siteDescription} />
+    <meta name="twitter:description" content={siteDescription} />
+    <meta property="og:description" content={siteDescription} />
+
+    <title>{siteTitle}</title>
+    <meta name="title" content={siteTitle} />
+    <meta property="og:title" content={siteTitle} />
+    <meta name="twitter:title" content={siteTitle} />
+
+    {ogImage && (
+      <>
+        <meta property="og:image" content={ogImage} />
+        <meta name="twitter:image" content={ogImage} />
+        <meta
+          property="og:image:alt"
+          content={alt ?? "Shoggoth With Smiley Face"}
+        />
+        <meta
+          name="twitter:image:alt"
+          content={alt ?? "Shoggoth With Smiley Face"}
+        />
+        <meta name="twitter:card" content="summary_large_image" />
+      </>
+    )}
+
+    {noIndex && <meta name="robots" content="noindex" />}
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,800;1,900&family=Noto+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <script is:inline>
+      (() => {
+        const hash = window.location.hash || "";
+        if (!hash.startsWith("#/")) return;
+
+        const route = hash.slice(1);
+        const redirects = {
+          "/tetraspace-shills-list": "/tetraspace-shills-list/",
+          "/effective-altruism": "/effective-altruism/",
+          "/futarchy": "/futarchy/",
+          "/futarchy/go-to-space": "/futarchy/go-to-space/",
+          "/glossary": "/glossary/",
+          "/canary": "/canary/",
+          "/blog/against-donor-lottery":
+            "https://forum.effectivealtruism.org/posts/eWp6raK5iQ8sfvh4M/reasons-why-one-might-not-give-to-a-donor-lottery",
+        };
+
+        const target = redirects[route];
+        if (!target) return;
+
+        const current = `${window.location.pathname}${window.location.search}`;
+        if (current !== target) {
+          window.location.replace(target);
+        }
+      })();
+    </script>
+    <main class="main">
+      <slot />
+    </main>
+  </body>
+</html>
 
 <style is:global>
   body {
@@ -71,90 +165,3 @@ const { title, ogImage, alt, description } = Astro.props;
     white-space: nowrap;
   }
 </style>
-
-<html lang="en-GB">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="icon" href="/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="DarkMagenta" />
-    <meta
-      name="description"
-      content={description ?? "Homepage of Tetraspace"}
-    />
-    <link rel="manifest" href="/manifest.json" />
-    <link rel="sitemap" href="/sitemap-index.xml" />
-    <title>{title ? `Shoggoth Gallery - ${title}` : "Tetrasite!"}</title>
-    <meta
-      name="title"
-      content={title ? `Shoggoth Gallery - ${title}` : "Tetrasite!"}
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
-    <meta
-      property="twitter:url"
-      content={new URL(Astro.url.pathname, Astro.site)}
-    />
-    <meta
-      property="twitter:title"
-      content={title ? `Shoggoth Gallery - ${title}` : "Tetrasite!"}
-    />
-    <meta
-      property="twitter:description"
-      content={description ?? "Homepage of Tetraspace"}
-    />
-    {ogImage && (
-      <>
-        <meta property="og:image" content={ogImage} />
-        <meta name="twitter:image" content={ogImage} />
-        <meta
-          property="og:image:alt"
-          content={alt ?? "Shoggoth With Smiley Face"}
-        />
-        <meta
-          property="twitter:image:alt"
-          content={alt ?? "Shoggoth With Smiley Face"}
-        />
-        <meta name="twitter:card" content="summary_large_image" />
-      </>
-    )}
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,800;1,900&family=Noto+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-
-  <body>
-    <script is:inline>
-      (() => {
-        const hash = window.location.hash || "";
-        if (!hash.startsWith("#/")) return;
-
-        const route = hash.slice(1);
-        const redirects = {
-          "/tetraspace-shills-list": "/tetraspace-shills-list",
-          "/effective-altruism": "/effective-altruism",
-          "/futarchy": "/futarchy",
-          "/futarchy/go-to-space": "/futarchy/go-to-space",
-          "/glossary": "/glossary",
-          "/canary": "/canary",
-          "/blog/against-donor-lottery":
-            "https://forum.effectivealtruism.org/posts/eWp6raK5iQ8sfvh4M/reasons-why-one-might-not-give-to-a-donor-lottery",
-        };
-
-        const target = redirects[route];
-        if (!target) return;
-
-        const current = `${window.location.pathname}${window.location.search}`;
-        if (current !== target) {
-          window.location.replace(target);
-        }
-      })();
-    </script>
-    <main class="main">
-      <slot />
-    </main>
-  </body>
-</html>

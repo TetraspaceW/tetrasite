@@ -57,7 +57,7 @@ const og = await getImage({ src: comic.data.image, format: "png" });
 </style>
 
 <SiteLayout
-  title={comic.data.title}
+  title={`Shoggoth Gallery - ${comic.data.title}`}
   ogImage={new URL(og.src, Astro.site).href}
   alt={comic.data.alt}
   description={

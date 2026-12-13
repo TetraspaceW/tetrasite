@@ -7,8 +7,12 @@ import sitemap from '@astrojs/sitemap';
 // https://astro.build/config
 export default defineConfig({
   integrations: [react(), sitemap({
-    filter: (page) => !new URL(page).pathname.startsWith('/futarchy/'),
+    filter: (page) => {
+      const pathname = new URL(page).pathname;
+      return !pathname.startsWith('/futarchy/') && pathname !== "/comics/"
+    },
   })],
   site: 'https://thetetra.space',
+  trailingSlash: 'always',
   prefetch: true,
 });
