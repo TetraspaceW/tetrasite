@@ -1,7 +1,7 @@
 import type { JSX } from "react";
 
 export type DonationData = {
-  date: Date;
+  date: string;
   organisation: Organisation;
   causeArea: CauseArea;
   description: JSX.Element;
@@ -106,7 +106,7 @@ const organisations = {
 
 export const donations: DonationData[] = [
   {
-    date: new Date("2020-09-30"),
+    date: "2020-09-30",
     organisation: organisations.ltff,
     causeArea: cause.lt,
     description: (
@@ -136,14 +136,14 @@ export const donations: DonationData[] = [
     amount: 50,
   },
   {
-    date: new Date("2020-10-30"),
+    date: "2020-10-30",
     organisation: organisations.ltff,
     causeArea: cause.lt,
     amount: 50,
     description: <></>,
   },
   {
-    date: new Date("2020-11-11"),
+    date: "2020-11-11",
     organisation: organisations.amf,
     causeArea: cause.gp,
     description: (
@@ -159,14 +159,14 @@ export const donations: DonationData[] = [
     amount: 18.75,
   },
   {
-    date: new Date("2020-11-18"),
+    date: "2020-11-18",
     organisation: organisations.ltff,
     causeArea: cause.lt,
     amount: 200,
     description: <></>,
   },
   {
-    date: new Date("2020-11-20"),
+    date: "2020-11-20",
     organisation: organisations.gw,
     causeArea: cause.gp,
     amount: 25,
@@ -182,7 +182,7 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2020-11-25"),
+    date: "2020-11-25",
     organisation: organisations.dl,
     causeArea: cause.l,
     amount: 12.5,
@@ -197,14 +197,14 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2020-11-30"),
+    date: "2020-11-30",
     organisation: organisations.ltff,
     causeArea: cause.lt,
     amount: 50,
     description: <></>,
   },
   {
-    date: new Date("2020-12-01"),
+    date: "2020-12-01",
     organisation: organisations.gd,
     causeArea: cause.gp,
     amount: 18.79,
@@ -227,11 +227,11 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2020-12-02"),
+    date: "2020-12-02",
     description: (
       <p>
-        <a href="https://www.every.org/">every.org</a> offers $25 charity
-        gift cards, redeemable after donating $10. I made this out to MIRI as a
+        <a href="https://www.every.org/">every.org</a> offers $25 charity gift
+        cards, redeemable after donating $10. I made this out to MIRI as a
         default inoffensive longtermist organization.
       </p>
     ),
@@ -240,7 +240,7 @@ export const donations: DonationData[] = [
     organisation: organisations.miri,
   },
   {
-    date: new Date("2020-12-15"),
+    date: "2020-12-15",
     causeArea: cause.a,
     organisation: organisations.thl,
     amount: 32.81,
@@ -252,7 +252,7 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2020-12-18"),
+    date: "2020-12-18",
     causeArea: cause.l,
     organisation: organisations.dl,
     amount: 50,
@@ -265,14 +265,14 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2020-12-22"),
+    date: "2020-12-22",
     causeArea: cause.l,
     organisation: organisations.dl,
     amount: 50,
     description: <></>,
   },
   {
-    date: new Date("2021-04-24"),
+    date: "2021-04-24",
     causeArea: cause.lt,
     organisation: organisations.ltff,
     amount: 600,
@@ -284,7 +284,7 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2021-07-12"),
+    date: "2021-07-12",
     causeArea: cause.e,
     organisation: organisations.fp_ccf,
     amount: 125,
@@ -294,11 +294,11 @@ export const donations: DonationData[] = [
           At UK levels of carbon intensity, 1 day of income is about enough to
           fund sequestration or emissions reduction of one’s yearly CO2
           emissions ($38k&nbsp;gdp&nbsp;per&nbsp;capita, one day of which is
-          $100, 6&nbsp;tonnes means $15/tonne, which is about offset costs). Since,
-          if everyone donated enough to avert their carbon emissions, global
-          warming would be solved, I donated about a day worth of my income to
-          reducing the amount of carbon dioxide in the atmosphere. A tentative
-          name for this if I generalize it into a campaign is{" "}
+          $100, 6&nbsp;tonnes means $15/tonne, which is about offset costs).
+          Since, if everyone donated enough to avert their carbon emissions,
+          global warming would be solved, I donated about a day worth of my
+          income to reducing the amount of carbon dioxide in the atmosphere. A
+          tentative name for this if I generalize it into a campaign is{" "}
           <a href="https://schelling.pt/web/statuses/106590854591262871">
             #AllInADaysWork
           </a>
@@ -315,7 +315,7 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2021-10-21"),
+    date: "2021-10-21",
     amount: 73.31,
     causeArea: cause.m,
     organisation: organisations.cea,
@@ -323,10 +323,10 @@ export const donations: DonationData[] = [
       <>
         <p>
           Between April and October, I become more intuitively aware of the
-          heavy-tailed-ness of effective altruism, especially given the continued
-          rise of Sam Bankman-Fried, who in April had $9 billion and in October
-          had $23 billion, all pledged to eventually be donated to effective
-          altruism. At the end of July,
+          heavy-tailed-ness of effective altruism, especially given the
+          continued rise of Sam Bankman-Fried, who in April had $9 billion and
+          in October had $23 billion, all pledged to eventually be donated to
+          effective altruism. At the end of July,
           <a href="https://forum.effectivealtruism.org/posts/zA6AnNnYBwuokF8kB/is-effective-altruism-growing-an-update-on-the-stock-of">
             Benjamin Todd estimated
           </a>{" "}
@@ -362,7 +362,7 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2021-11-18"),
+    date: "2021-11-18",
     amount: 14.11,
     causeArea: cause.nea,
     organisation: organisations.tdf,
@@ -383,7 +383,7 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2021-11-10"),
+    date: "2021-11-10",
     amount: 73.95,
     causeArea: cause.m,
     organisation: organisations.fp,
@@ -401,7 +401,7 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2021-11-27"),
+    date: "2021-11-27",
     amount: 2619.46,
     causeArea: cause.l,
     organisation: organisations.dl,
@@ -434,7 +434,7 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2021-12-12"),
+    date: "2021-12-12",
     amount: 75,
     causeArea: cause.a,
     organisation: organisations.awf,
@@ -474,7 +474,7 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2022-07-18"),
+    date: "2022-07-18",
     organisation: organisations.fp_ccf,
     causeArea: cause.e,
     amount: 147.24,
@@ -497,7 +497,7 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2022-10-10"),
+    date: "2022-10-10",
     amount: 31.25,
     organisation: organisations.gw,
     causeArea: cause.gp,
@@ -512,7 +512,7 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2022-11-01"),
+    date: "2022-11-01",
     amount: 43.57,
     organisation: organisations.miri,
     causeArea: cause.lt,
@@ -541,15 +541,16 @@ export const donations: DonationData[] = [
         </p>
         <p>
           Possibly CEA might be better, though I haven't estimated the
-          flow-through funding specifically towards well-aimed alignment research
-          that tries to be something that scales up to superintelligences (i.e.
-          actually notkilleveryoneism) from attracting large donors.
+          flow-through funding specifically towards well-aimed alignment
+          research that tries to be something that scales up to
+          superintelligences (i.e. actually notkilleveryoneism) from attracting
+          large donors.
         </p>
       </>
     ),
   },
   {
-    date: new Date("2022-12-01"),
+    date: "2022-12-01",
     organisation: organisations.miri,
     causeArea: cause.lt,
     amount: 42.02,
@@ -564,7 +565,7 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2023-01-05"),
+    date: "2023-01-05",
     amount: 4010.43,
     organisation: organisations.miri,
     causeArea: cause.lt,
@@ -575,7 +576,7 @@ export const donations: DonationData[] = [
         was split between them and it seems that MIRI is efficient with respect
         to the alignment community, in the sense that if there's some avenue
         that has a large amount of hope, MIRI would be working on that. One{" "}
-        <a href="/blog/against-donor-lottery">
+        <a href="https://forum.effectivealtruism.org/posts/eWp6raK5iQ8sfvh4M/reasons-why-one-might-not-give-to-a-donor-lottery">
           reason you might not give to a donor lottery
         </a>{" "}
         is if the overhead of a donor lottery isn't worth the additional
@@ -588,7 +589,7 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2023-07-15"),
+    date: "2023-07-15",
     amount: 76.84,
     organisation: organisations.awf,
     causeArea: cause.a,
@@ -606,7 +607,7 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2023-08-15"),
+    date: "2023-08-15",
     amount: 62.5,
     organisation: organisations.awf,
     causeArea: cause.a,
@@ -648,7 +649,7 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2023-11-17"),
+    date: "2023-11-17",
     amount: 187.5,
     organisation: organisations.miri,
     causeArea: cause.lt,
@@ -677,7 +678,7 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2023-11-17"),
+    date: "2023-11-17",
     amount: 12.5,
     organisation: organisations.gwwc,
     causeArea: cause.m,
@@ -689,7 +690,7 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2023-12-05"),
+    date: "2023-12-05",
     amount: 12.5,
     organisation: organisations.de,
     causeArea: cause.m,
@@ -711,7 +712,7 @@ export const donations: DonationData[] = [
     ),
   },
   {
-    date: new Date("2023-12-23"),
+    date: "2023-12-23",
     amount: 3699.74,
     organisation: organisations.dl,
     causeArea: cause.l,
@@ -731,49 +732,46 @@ export const donations: DonationData[] = [
           </a>
           .
         </p>
-        <p>
-          <blockquote cite="https://twitter.com/TetraspaceWest/status/1738634682084782367">
-            <p>just blew my entire donation budget on lottery tickets</p>
-            <p>donor lottery tickets 😎</p>
-            <p>
-              Donor lotteries: there is a pool of $100,000, and you win that
-              entire pool to grant to charities with a probability proportional
-              to how much you pay in; paying $1,000 gives you a 1% chance of
-              winning.
-            </p>
-            <p>
-              Because how effective a donation is increases with the effort you
-              spend evaluating where to eventually send it, this means that
-              <ul>
-                <li>
-                  the donation amount is the same in expectation (1% chance of
-                  donating $100k = 100% chance of donating 1k)
-                </li>
-                <li>
-                  and the donation is more effective, because if you win it will
-                  be worth you spending more time evaluating (1% chance of 101k
-                  utils &gt; 100% chance of 1k utils)
-                </li>
-              </ul>
-            </p>
-            <p>
-              It doesn't matter if the other people care about things you don't
-              care about, because this argument that it's +EV is independent of
-              the behaviour of the other participants.
-            </p>
-            <p>
-              (Though if lots of people participate in donor lotteries, more
-              donor lotteries will be run, so it might be a bad deal if other
-              participants being more effective by their standards makes the
-              world <em>worse</em> by your standards.)
-            </p>
-          </blockquote>
-        </p>
+        <blockquote cite="https://twitter.com/TetraspaceWest/status/1738634682084782367">
+          <p>just blew my entire donation budget on lottery tickets</p>
+          <p>donor lottery tickets 😎</p>
+          <p>
+            Donor lotteries: there is a pool of $100,000, and you win that
+            entire pool to grant to charities with a probability proportional to
+            how much you pay in; paying $1,000 gives you a 1% chance of winning.
+          </p>
+          <p>
+            Because how effective a donation is increases with the effort you
+            spend evaluating where to eventually send it, this means that
+          </p>
+          <ul>
+            <li>
+              the donation amount is the same in expectation (1% chance of
+              donating $100k = 100% chance of donating 1k)
+            </li>
+            <li>
+              and the donation is more effective, because if you win it will be
+              worth you spending more time evaluating (1% chance of 101k utils
+              &gt; 100% chance of 1k utils)
+            </li>
+          </ul>
+          <p>
+            It doesn't matter if the other people care about things you don't
+            care about, because this argument that it's +EV is independent of
+            the behaviour of the other participants.
+          </p>
+          <p>
+            (Though if lots of people participate in donor lotteries, more donor
+            lotteries will be run, so it might be a bad deal if other
+            participants being more effective by their standards makes the world{" "}
+            <em>worse</em> by your standards.)
+          </p>
+        </blockquote>
       </>
     ),
   },
   {
-    date: new Date(2026, 5, 30),
+    date: "2026-05-30",
     organisation: organisations.hki,
     causeArea: cause.gp,
     description: (
@@ -792,28 +790,28 @@ export const donations: DonationData[] = [
     amount: 18.75,
   },
   {
-    date: new Date(2026, 5, 30),
+    date: "2026-05-30",
     organisation: organisations.miri,
     causeArea: cause.lt,
     description: <p>Cute girl on Discord told me to.</p>,
     amount: 15.37,
   },
   {
-    date: new Date(2026, 5, 30),
+    date: "2026-05-30",
     organisation: organisations.li,
     causeArea: cause.lt,
     description: <p>Cute girl on Discord told me to.</p>,
     amount: 15.37,
   },
   {
-    date: new Date(2026, 5, 30),
+    date: "2026-05-30",
     organisation: organisations.amf,
     causeArea: cause.gp,
     description: <p>Cute girl on Discord told me to.</p>,
     amount: 15.37,
   },
   {
-    date: new Date(2026, 8, 11),
+    date: "2026-08-11",
     organisation: organisations.gwwcmf,
     causeArea: cause.gp,
     description: (

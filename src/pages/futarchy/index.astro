@@ -4,7 +4,7 @@ import Comparison from "../../components/Futarchy/Comparison.astro";
 import Manifold from "../../components/Futarchy/Manifold.astro";
 import SiteLayout from "../../layouts/SiteLayout.astro";
 
-const lastUpdated = new Date("2026-04-14");
+const lastUpdated = "2026-04-14";
 ---
 
 <style>
@@ -150,9 +150,8 @@ const lastUpdated = new Date("2026-04-14");
   <Manifold slug="Tetraspace/if-this-person-is-the-leader-of-the-8QNARsC6Oq" />
 
   <p>
-    A summary table of these probabilities for the main contenders as of {
-      lastUpdated.toDateString()
-    } is below.
+    A summary table of these probabilities for the main contenders as of{" "}
+    <time datetime={lastUpdated}>{lastUpdated}</time> is below.
   </p>
 
   <table class="probs-table" border={1}>
@@ -306,8 +305,10 @@ const lastUpdated = new Date("2026-04-14");
       </p>
       <table class="probs-table" border={1}>
         <thead>
-          <th>Candidate</th>
-          <th>P(win|VP)</th>
+          <tr>
+            <th>Candidate</th>
+            <th>P(win|VP)</th>
+          </tr>
         </thead>
         <tbody>
           <tr>

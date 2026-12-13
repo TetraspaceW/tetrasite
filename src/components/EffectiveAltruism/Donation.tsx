@@ -23,7 +23,9 @@ export const Donation = ({ donation }: DonationProps) => {
 
   return (
     <tr>
-      <td className="table-nowrap-cell">{date.toISOString().split("T")[0]}</td>
+      <td className="table-nowrap-cell">
+        <time dateTime={date}>{date}</time>
+      </td>
       <td>
         <p>
           <a href={url}>{name}</a>

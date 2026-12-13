@@ -5,15 +5,18 @@ import SiteLayout from "../layouts/SiteLayout.astro";
 ---
 
 <SiteLayout>
-  <PageHeader title="Glossary" lastUpdated={new Date("2025-11-17")} />
+  <PageHeader title="Glossary" lastUpdated="2025-11-17" />
   <h2>Tetraglossary</h2>
-  {
-    glossaryEntries
-      .sort((a, b) => (a.term.toLowerCase() < b.term.toLowerCase() ? -1 : 1))
+  <dl>
+    {glossaryEntries
+      .toSorted((a, b) => a.term.localeCompare(b.term))
       .map(({ term, definition }) => (
-        <p>
-          <strong>{term}</strong> - {definition}
-        </p>
-      ))
-  }
+        <>
+          <dt>
+            <strong>{term}</strong>
+          </dt>
+          <dd>{definition}</dd>
+        </>
+      ))}
+  </dl>
 </SiteLayout>

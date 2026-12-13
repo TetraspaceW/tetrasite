@@ -1,34 +1,47 @@
+---
+import { Image } from "astro:assets";
+import her from "../assets/her.png";
+import her2 from "../assets/her2.png";
+import vtuber from "../assets/vtuber.png";
+
+const herDescription = (model: string) =>
+  `Smiling ${model}-generated portrait of an anime girl with white hair in a fluffy bob, pink eyes, a flower-like AI generation artefact in her hair, and a shirt collar.`;
+
+const herAlt = herDescription("StyleGAN");
+const her2Alt = herDescription("NovelAI");
+const vtuberAlt =
+  "A VTuber-style logo for Tetraspace. Tetra Space is written on two seperate lines in a sparkling bubble font. Tetra is written in cyan and has diamond-shaped sparkles, and Space is written in magenta and has flower-shaped sparkles. To the left is a gem emoji, to the right is a magnifying glass, and above is a shoggoth.";
+---
+
 <script>
   const logoImage = document.getElementById("logo-image");
-  const herDescription = ["StyleGAN", "NovelAI"].map(
-    (model) =>
-      `Smiling ${model}-generated portrait of an anime girl with white hair in a fluffy bob, pink eyes, a flower-like AI generation artefact in her hair, and a shirt collar.`,
-  );
 
   if (logoImage instanceof HTMLImageElement) {
     const isUwu = new URLSearchParams(window.location.search).has("uwu");
     if (isUwu) {
-      logoImage.src = "/vtuber.png";
-      logoImage.alt =
-        "A VTuber-style logo for Tetraspace. Tetra Space is written on two seperate lines in a sparkling bubble font. Tetra is written in cyan and has diamond-shaped sparkles, and Space is written in magenta and has flower-shaped sparkles. To the left is a gem emoji, to the right is a magnifying glass, and above is a shoggoth.";
+      if (logoImage.dataset.vtuberSrc) {
+        logoImage.src = logoImage.dataset.vtuberSrc;
+      }
+      if (logoImage.dataset.vtuberAlt) {
+        logoImage.alt = logoImage.dataset.vtuberAlt;
+      }
 
       const logoLink = document.getElementById("logo-link");
-
       if (logoLink instanceof HTMLAnchorElement) {
         logoLink.href =
           "https://twitter.com/FemboyFounder/status/1781518824837443835";
       }
     } else {
-      logoImage.src = "/her2.png";
-      logoImage.alt = herDescription[1];
+      const defaultSrc = logoImage.src;
+      const defaultAlt = logoImage.alt;
 
       logoImage.addEventListener("mouseenter", () => {
-        logoImage.src = "/her.png";
-        logoImage.alt = herDescription[0];
+        if (logoImage.dataset.herSrc) logoImage.src = logoImage.dataset.herSrc;
+        if (logoImage.dataset.herAlt) logoImage.alt = logoImage.dataset.herAlt;
       });
       logoImage.addEventListener("mouseleave", () => {
-        logoImage.src = "/her2.png";
-        logoImage.alt = herDescription[1];
+        logoImage.src = defaultSrc;
+        logoImage.alt = defaultAlt;
       });
     }
   }
@@ -40,6 +53,7 @@
     margin-left: auto;
     margin-right: auto;
     height: 200pt;
+    width: auto;
   }
 
   .center {
@@ -47,14 +61,21 @@
   }
 </style>
 
-<a id="logo-link"><img id="logo-image" class="her-image" /></a>
-<noscript>
-  <img
-    src="/her.png"
+<a id="logo-link">
+  <Image
+    id="logo-image"
+    src={her2}
+    height={534}
+    format="png"
+    alt={her2Alt}
     class="her-image"
-    alt="Smiling StyleGAN-generated portrait of an anime girl with white hair in a fluffy bob, pink eyes, a flower-like AI generation artefact in her hair, and a shirt collar."
+    priority
+    data-her-src={her.src}
+    data-her-alt={herAlt}
+    data-vtuber-src={vtuber.src}
+    data-vtuber-alt={vtuberAlt}
   />
-</noscript>
+</a>
 <div class="center">
   <p>💎</p>
 </div>

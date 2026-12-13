@@ -1,6 +1,6 @@
 # thetetra.space
 
-<img src="https://thetetra.space/her.png" width="250"/>
+<img src="./src/assets/her.png" width="250"/>
 "Hi! I'm Tetraspace ✨💎."
 
 

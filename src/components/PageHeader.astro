@@ -2,7 +2,7 @@
 interface Props {
   title: string;
   created?: string;
-  lastUpdated?: Date;
+  lastUpdated?: string;
 }
 
 const { title, created, lastUpdated } = Astro.props;
@@ -15,7 +15,7 @@ const { title, created, lastUpdated } = Astro.props;
 {created && <em>Created: {created}. </em>}
 {
   lastUpdated && (
-    <em>Last updated: {lastUpdated.toISOString().split("T")[0]}. </em>
+    <em>Last updated: <time datetime={lastUpdated}>{lastUpdated}</time>. </em>
   )
 }
 <slot />
