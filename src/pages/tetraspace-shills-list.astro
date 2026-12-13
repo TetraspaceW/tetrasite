@@ -18,18 +18,23 @@ import SiteLayout from "../layouts/SiteLayout.astro";
     some good additional matches (🥺 Send them if so? 👉👈)!
   </p>
   <p>
-    The concept of a shills list is something that I came across with <a
-      href="https://recordcrash.com/">Makin's shills list</a
-    >, which sure contains a lot of things that I like, and almost forms a canon
-    of something that's not exactly but related to rationalfic
-    (rational-adjacent-fic? 😜). I make no promises of being as canonical, but I
-    hope you enjoy!
+    The concept of a shills list is something that I came across with{" "}
+    <a href="https://recordcrash.com/">Makin's shills list</a>, which sure
+    contains a lot of things that I like, and almost forms a canon of something
+    that's not exactly but related to rationalfic (rational-adjacent-fic? 😜). I
+    make no promises of being as canonical, but I hope you enjoy!
   </p>
-  <table border={1} class="table">
-    <tr>
-      <th>Shill</th>
-      <th>Description</th>
-    </tr>
-    {shills.map((shill) => <Shill shill={shill} />)}
+  <table class="table">
+    <thead>
+      <tr>
+        <th scope="col">Shill</th>
+        <th scope="col">Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      {shills.map((shill) => (
+        <Shill shill={shill} />
+      ))}
+    </tbody>
   </table>
 </SiteLayout>

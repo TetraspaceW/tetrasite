@@ -15,20 +15,20 @@ const rowCount = Math.max(...data.map(({ metrics }) => metrics.length));
 <table width={"100%"} border={1} class="table">
   <thead>
     <tr>
-      {data.map(({ candidate }) => <th>{candidate}</th>)}
+      {data.map(({ candidate }) => (
+        <th scope="col">{candidate}</th>
+      ))}
     </tr>
   </thead>
   <tbody>
-    {
-      Array.from({ length: rowCount }, (_, rowIndex) => (
-        <tr>
-          {data.map(({ metrics }) => {
-            const metric = metrics[rowIndex];
+    {Array.from({ length: rowCount }, (_, rowIndex) => (
+      <tr>
+        {data.map(({ metrics }) => {
+          const metric = metrics[rowIndex];
 
-            return <td>{metric ? <Manifold slug={metric} /> : null}</td>;
-          })}
-        </tr>
-      ))
-    }
+          return <td>{metric ? <Manifold slug={metric} /> : null}</td>;
+        })}
+      </tr>
+    ))}
   </tbody>
 </table>

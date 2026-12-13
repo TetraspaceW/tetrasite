@@ -15,7 +15,7 @@ export const Donation = ({ donation }: DonationProps) => {
 
   // this sets area proportional to the donation amount
   const amountSize = Math.round(
-    (5 * Math.sqrt(amount)) / Math.floor(Math.log10(amount) + 4)
+    (5 * Math.sqrt(amount)) / Math.floor(Math.log10(amount) + 4),
   );
   const amountStyle = {
     fontSize: `${amountSize}px`,

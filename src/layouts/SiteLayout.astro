@@ -62,6 +62,11 @@ const { title, ogImage, alt, description } = Astro.props;
     }
   }
 
+  .table,
+  .table :is(th, td) {
+    border: 1px solid currentColor;
+  }
+
   .table-nowrap-cell {
     white-space: nowrap;
   }

@@ -163,19 +163,23 @@ import donationsChart from "../../assets/donationsChart.svg";
     covered by the number roughly corresponds to the amount, in the interests of
     scope sensitivity.
   </p>
-  <table border={1} class="table">
-    <tr>
-      <th>Date</th>
-      <th>Organization</th>
-      <th>Cause Area</th>
-      <th>Amount</th>
-      <th>Explanation</th>
-    </tr>
-    {donations
-      .toSorted((a, b) => b.date.localeCompare(a.date))
-      .map((donation) => (
-        <Donation donation={donation} />
-      ))}
+  <table class="table">
+    <thead>
+      <tr>
+        <th scope="col">Date</th>
+        <th scope="col">Organization</th>
+        <th scope="col">Cause Area</th>
+        <th scope="col">Amount</th>
+        <th scope="col">Explanation</th>
+      </tr>
+    </thead>
+    <tbody>
+      {donations
+        .toSorted((a, b) => b.date.localeCompare(a.date))
+        .map((donation) => (
+          <Donation donation={donation} />
+        ))}
+    </tbody>
   </table>
   <h2>Chart</h2>
   <p>Chart of my donations by cause area and date, up to 2023-12-30.</p>
