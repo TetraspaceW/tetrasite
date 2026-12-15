@@ -1,5 +1,4 @@
 ---
-import { Image } from "astro:assets";
 import her from "../assets/her.png";
 import her2 from "../assets/her2.png";
 import vtuber from "../assets/vtuber.png";
@@ -14,46 +13,52 @@ const vtuberAlt =
 ---
 
 <script>
-  const logoImage = document.getElementById("logo-image");
+  const isUwu = new URLSearchParams(window.location.search).has("uwu");
+  if (isUwu) {
+    const logoLink = document.getElementById("logo-link");
+    const logoImage = document.getElementById("logo-image");
 
-  if (logoImage instanceof HTMLImageElement) {
-    const isUwu = new URLSearchParams(window.location.search).has("uwu");
-    if (isUwu) {
+    if (logoLink instanceof HTMLAnchorElement) {
+      logoLink.classList.add("is-uwu");
+      logoLink.href =
+        "https://twitter.com/FemboyFounder/status/1781518824837443835";
+    }
+
+    if (logoImage instanceof HTMLImageElement) {
       if (logoImage.dataset.vtuberSrc) {
         logoImage.src = logoImage.dataset.vtuberSrc;
       }
       if (logoImage.dataset.vtuberAlt) {
         logoImage.alt = logoImage.dataset.vtuberAlt;
       }
-
-      const logoLink = document.getElementById("logo-link");
-      if (logoLink instanceof HTMLAnchorElement) {
-        logoLink.href =
-          "https://twitter.com/FemboyFounder/status/1781518824837443835";
-      }
-    } else {
-      const defaultSrc = logoImage.src;
-      const defaultAlt = logoImage.alt;
-
-      logoImage.addEventListener("mouseenter", () => {
-        if (logoImage.dataset.herSrc) logoImage.src = logoImage.dataset.herSrc;
-        if (logoImage.dataset.herAlt) logoImage.alt = logoImage.dataset.herAlt;
-      });
-      logoImage.addEventListener("mouseleave", () => {
-        logoImage.src = defaultSrc;
-        logoImage.alt = defaultAlt;
-      });
     }
   }
 </script>
 
 <style>
-  .her-image {
+  .logo-link {
     display: block;
+    width: fit-content;
     margin-left: auto;
     margin-right: auto;
+  }
+
+  .her-image {
+    display: block;
     height: 200pt;
     width: auto;
+  }
+
+  .her-hover {
+    display: none;
+  }
+
+  .logo-link:not(.is-uwu):hover .her-default {
+    display: none;
+  }
+
+  .logo-link:not(.is-uwu):hover .her-hover {
+    display: block;
   }
 
   .center {
@@ -61,19 +66,24 @@ const vtuberAlt =
   }
 </style>
 
-<a id="logo-link">
-  <Image
+<a id="logo-link" class="logo-link">
+  <img
     id="logo-image"
-    src={her2}
-    height={534}
-    format="png"
+    src={her2.src}
+    width={her2.width}
+    height={her2.height}
     alt={her2Alt}
-    class="her-image"
-    priority
-    data-her-src={her.src}
-    data-her-alt={herAlt}
+    class="her-image her-default"
+    fetchpriority="high"
     data-vtuber-src={vtuber.src}
     data-vtuber-alt={vtuberAlt}
+  />
+  <img
+    src={her.src}
+    width={her.width}
+    height={her.height}
+    alt={herAlt}
+    class="her-image her-hover"
   />
 </a>
 <div class="center">
