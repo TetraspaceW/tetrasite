@@ -77,4 +77,10 @@ const og = await getImage({ src: comic.data.image, format: "png" });
 
   <Content />
   <ComicNavigation prev={prev} next={next} first={first} last={last} />
+  {next && (
+    <>
+      <link slot="head" href={`/comics/${next.data.number}`} rel="prefetch" />
+      <link slot="head" href={next.data.image.src} rel="prefetch" as="image" />
+    </>
+  )}
 </SiteLayout>
