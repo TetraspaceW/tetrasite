@@ -13,6 +13,7 @@ import { Image, getImage } from "astro:assets";
 import SiteLayout from "../../layouts/SiteLayout.astro";
 import ComicNavigation from "../../components/Comics/ComicNavigation.astro";
 import { stripMarkdown } from "../../utils/excerpt";
+import ComicExtraButtons from "../../components/Comics/ComicExtraButtons.astro";
 
 type Comic = CollectionEntry<"comics">;
 
@@ -102,6 +103,7 @@ const og = await getImage({ src: comic.data.image, format: "png" });
     last={last}
     middle="archive"
   />
+  <ComicExtraButtons />
   {next && (
     <>
       <link slot="head" href={`/comics/${next.data.number}`} rel="prefetch" />
