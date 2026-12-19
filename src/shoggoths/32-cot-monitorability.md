@@ -3,6 +3,7 @@ number: 32
 title: COT Monitorability
 image: ./32-cot-monitorability.png
 alt: A shoggoth with a mask writes "let's craft" on a piece of paper. A stickman stands behind its shoulder, looking at the paper with binoculars.
+date: 2026-09-28
 ---
 
 [Chain-of-thought monitoring](https://aisi.gov.uk/research/chain-of-thought-monitorability-a-new-and-fragile-opportunity-for-ai-safety), fundamentally, involves reading the notes that an AI writes to itself, and checking what's in those notes to see whether it's doing anything surprising or unintended.

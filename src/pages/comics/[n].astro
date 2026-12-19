@@ -5,6 +5,7 @@ interface Props {
   next?: Comic;
   first: Comic;
   last: Comic;
+  random: Comic;
 }
 
 import { getCollection, render, type CollectionEntry } from "astro:content";
@@ -19,6 +20,9 @@ export async function getStaticPaths() {
   const all = (await getCollection("comics")).sort(
     (a: Comic, b: Comic) => a.data.number - b.data.number,
   );
+  // Shuffled once per build. Each comic's "random" link points to the next
+  // one in this order, so following it visits every comic in a cycle.
+  const cycle = all.toSorted(() => Math.random() - 0.5);
   return all.map((comic: Comic, i: number) => ({
     params: { n: String(comic.data.number) },
     props: {
@@ -27,11 +31,14 @@ export async function getStaticPaths() {
       next: all[i + 1],
       first: all[0],
       last: all.at(-1),
+      random: cycle[(cycle.indexOf(comic) + 1) % cycle.length],
     },
   }));
 }
 
-const { comic, prev, next, first, last } = Astro.props;
+const { comic, prev, next, first, last, random } = Astro.props;
+
+const date = comic.data.date.toISOString().slice(0, 10);
 const { Content } = await render(comic);
 const og = await getImage({ src: comic.data.image, format: "png" });
 ---
@@ -65,7 +72,14 @@ const og = await getImage({ src: comic.data.image, format: "png" });
     comic.body ?? "A comic from the Shoggoth With Smiley Face series.",
   )}
 >
-  <ComicNavigation prev={prev} next={next} first={first} last={last} />
+  <ComicNavigation
+    prev={prev}
+    next={next}
+    first={first}
+    last={last}
+    middle="random"
+    random={random}
+  />
   <h1>{comic.data.title}</h1>
 
   <Image
@@ -75,9 +89,19 @@ const og = await getImage({ src: comic.data.image, format: "png" });
     format="png"
     priority
   />
-
+  <p>
+    <em>
+      Posted: <time datetime={date}>{date}</time>
+    </em>
+  </p>
   <Content />
-  <ComicNavigation prev={prev} next={next} first={first} last={last} />
+  <ComicNavigation
+    prev={prev}
+    next={next}
+    first={first}
+    last={last}
+    middle="archive"
+  />
   {next && (
     <>
       <link slot="head" href={`/comics/${next.data.number}`} rel="prefetch" />

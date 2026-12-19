@@ -8,10 +8,12 @@ interface Props {
   next?: Comic;
   first: Comic;
   last: Comic;
+  middle: "random" | "archive";
+  random?: Comic;
 }
 
 const href = (c: Comic) => `/comics/${c.data.number}/`;
-const { prev, next, first, last } = Astro.props;
+const { prev, next, first, last, middle, random } = Astro.props;
 ---
 
 <style>
@@ -35,6 +37,15 @@ const { prev, next, first, last } = Astro.props;
     </a>
   ) : (
     <div>prev</div>
+  )}
+  {middle === "random" ? (
+    random && last.data.number > 1 ? (
+      <a href={href(random)}>random</a>
+    ) : (
+      <div>random</div>
+    )
+  ) : (
+    <a href="/comics/archive/">archive</a>
   )}
   {next ? (
     <a href={href(next)} rel="next" data-astro-prefetch="load">

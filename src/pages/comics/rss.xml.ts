@@ -28,6 +28,7 @@ export async function GET(context: APIContext) {
         link: `/comics/${comic.data.number}/`,
         description: comic.data.alt,
         content: `${imageHtml}${notesHtml}`,
+        pubDate: comic.data.date,
       };
     }),
   );
