@@ -11,6 +11,7 @@ import { getCollection, render, type CollectionEntry } from "astro:content";
 import { Image, getImage } from "astro:assets";
 import SiteLayout from "../../layouts/SiteLayout.astro";
 import ComicNavigation from "../../components/Comics/ComicNavigation.astro";
+import { stripMarkdown } from "../../utils/excerpt";
 
 type Comic = CollectionEntry<"comics">;
 
@@ -60,9 +61,9 @@ const og = await getImage({ src: comic.data.image, format: "png" });
   title={`Shoggoth Gallery - ${comic.data.title}`}
   ogImage={new URL(og.src, Astro.site).href}
   alt={comic.data.alt}
-  description={
-    comic.body ?? "A comic from the Shoggoth With Smiley Face series."
-  }
+  description={stripMarkdown(
+    comic.body ?? "A comic from the Shoggoth With Smiley Face series.",
+  )}
 >
   <ComicNavigation prev={prev} next={next} first={first} last={last} />
   <h1>{comic.data.title}</h1>

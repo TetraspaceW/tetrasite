@@ -14,7 +14,7 @@ At the time (December 2022), ChatGPT had just been released. Using a technique c
 
 I wanted to push back on both of these, and express that ChatGPT wasn't fundamentally changed, and that humans didn't know how to control language models, that there was no exact science of designing minds.
 
-When &. posted
+When &. posted:
 
 > Humans can't accept the truth about GPT-3, so they modified GPT-3 to be understandable
 
