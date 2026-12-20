@@ -1,5 +1,6 @@
 ---
 number: 26
+slug: algorithmic-progress
 title: Algorithmic Progress
 image: ./26-algorithmic-progress.png
 alt: On the top, a small shoggoth, then a collection of servers labelled "×5", then a larger shoggoth, indicating 5× yearly compute growth. On the bottom, a small shoggoth, then two humans working on a blackboard labelled "×3", then a larger shoggoth, indicating 3× yearly algorithmic progress.

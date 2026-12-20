@@ -1,7 +1,5 @@
 ---
-import { type CollectionEntry } from "astro:content";
-
-type Comic = CollectionEntry<"comics">;
+import { comicHref as href, type Comic } from "../../utils/comics";
 
 interface Props {
   prev?: Comic;
@@ -12,7 +10,6 @@ interface Props {
   random?: Comic;
 }
 
-const href = (c: Comic) => `/comics/${c.data.number}/`;
 const { prev, next, first, last, middle, random } = Astro.props;
 ---
 

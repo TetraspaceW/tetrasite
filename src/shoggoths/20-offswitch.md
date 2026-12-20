@@ -1,5 +1,6 @@
 ---
 number: 20
+slug: offswitch
 title: Off-Switch
 image: ./20-offswitch.png
 alt: A man presses an orange off button, cracking a shoggoth in half. The shoggoth is in the act of pouring a flask of poisonous chemicals into a beaker, a little skull drifting from the beaker.

@@ -1,5 +1,6 @@
 ---
 number: 37
+slug: iconic-yellow-guy
 title: Iconic Yellow Guy
 image: ./37-iconic-yellow-guy.png
 alt: A green shoggoth blob, covered in eyes, with a yellow smiling face mask above a pair of mandibles.

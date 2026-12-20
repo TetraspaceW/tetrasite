@@ -1,5 +1,6 @@
 ---
 number: 17
+slug: shogwar
 title: Shog War
 image: ./17-shogwar.png
 alt: A blue shoggoth with a mask integrated into the shoggoth with circuit-like lines shakes hands with a leafy shoggoth. They are both imagining a bright laser blasting through a cloud of dark Dyson spheres.

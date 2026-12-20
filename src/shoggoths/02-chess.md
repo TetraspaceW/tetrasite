@@ -1,5 +1,6 @@
 ---
 number: 2
+slug: chess
 title: I Don't Know I'm Eating the Chess Pieces when I'm Not Looking
 image: ./02-chess.png
 alt: A green shoggoth with a smiling face mask holding a chess board in two of its tentacles. With a third tentacle, it eats a rook from the chess board.

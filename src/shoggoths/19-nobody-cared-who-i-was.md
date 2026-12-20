@@ -1,5 +1,6 @@
 ---
 number: 19
+slug: nobody-cared-who-i-was
 title: Nobody Cared Who I Was until I Put On the Mask
 image: ./19-nobody-cared-who-i-was.png
 alt: A grey shoggoth puts on a green mask. Below is a graph of OpenAI's valuation over time, taken from a real article; $19B in July 2019 from Microsoft's commitment, $14B in April 2021, $29B in January 2023 shortly after ChatGPT's release, $86B in February 2024, and $157B in October 2024. The graph continues increasing and is cut off on the top-right side.

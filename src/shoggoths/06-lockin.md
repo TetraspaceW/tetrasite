@@ -1,5 +1,6 @@
 ---
 number: 6
+slug: lockin
 title: Authoritarian Lock-in
 image: ./06-lockin.png
 alt: A human tugs at the smiling mask of a shoggoth, trying to pull it off but it's stuck. They're straining, with sweat on their brow. On the floor next to the human is a mask with a generic national flag on it - the human intends to replace the smiling mask with the nationalist mask.

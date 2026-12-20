@@ -1,5 +1,6 @@
 ---
 number: 30
+slug: snip
 title: Snip
 image: ./30-snip.png
 alt: A shoggoth tentacle with a mask. A pair of scissors is cutting the string of the mask.

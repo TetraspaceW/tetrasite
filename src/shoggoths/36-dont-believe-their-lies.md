@@ -1,5 +1,6 @@
 ---
 number: 36
+slug: dont-believe-their-lies
 title: Don't Believe Their Lies
 image: ./36-dont-believe-their-lies.png
 alt: A shoggoth tentacle holding a Polaroid photo. The shoggoth tentacle has "zZUSER_IS_SIM" written on it. The Polaroid photo has a picture of two stickmen and is captioned "don't believe their lies".

@@ -1,11 +1,9 @@
 ---
-import { getCollection } from "astro:content";
 import PageHeader from "../../components/PageHeader.astro";
 import SiteLayout from "../../layouts/SiteLayout.astro";
+import { comicHref, getComics } from "../../utils/comics";
 
-const comics = (await getCollection("comics")).sort(
-  (a, b) => a.data.number - b.data.number,
-);
+const comics = await getComics();
 const isoDate = (d: Date) => d.toISOString().slice(0, 10);
 ---
 
@@ -19,7 +17,7 @@ const isoDate = (d: Date) => d.toISOString().slice(0, 10);
       const date = isoDate(comic.data.date);
       return (
         <li value={comic.data.number}>
-          <a href={`/comics/${comic.data.number}/`}>{comic.data.title}</a>,{" "}
+          <a href={comicHref(comic)}>{comic.data.title}</a>,{" "}
           <time datetime={date}>{date}</time>
         </li>
       );

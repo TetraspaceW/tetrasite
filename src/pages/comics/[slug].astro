@@ -1,0 +1,112 @@
+---
+interface Props {
+  comic: Comic;
+  prev?: Comic;
+  next?: Comic;
+  first: Comic;
+  last: Comic;
+  random: Comic;
+}
+
+import { render } from "astro:content";
+import { Image, getImage } from "astro:assets";
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import ComicNavigation from "../../components/Comics/ComicNavigation.astro";
+import ComicExtraButtons from "../../components/Comics/ComicExtraButtons.astro";
+import {
+  comicDescription,
+  comicHref,
+  getComics,
+  type Comic,
+} from "../../utils/comics";
+
+export async function getStaticPaths() {
+  const all = await getComics();
+  // Shuffled once per build. Each comic's "random" link points to the next
+  // one in this order, so following it visits every comic in a cycle.
+  const cycle = all.toSorted(() => Math.random() - 0.5);
+  return all.map((comic, i) => ({
+    params: { slug: comic.data.slug },
+    props: {
+      comic,
+      prev: all[i - 1],
+      next: all[i + 1],
+      first: all[0],
+      last: all.at(-1),
+      random: cycle[(cycle.indexOf(comic) + 1) % cycle.length],
+    },
+  }));
+}
+
+const { comic, prev, next, first, last, random } = Astro.props;
+
+const date = comic.data.date.toISOString().slice(0, 10);
+const { Content } = await render(comic);
+const og = await getImage({ src: comic.data.image, format: "png" });
+---
+
+<style>
+  .comic-container {
+    margin: 0 auto;
+  }
+
+  .comic {
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+  }
+
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+    max-width: 50%;
+    margin: 0 auto;
+  }
+</style>
+
+<SiteLayout
+  title={`Shoggoth Gallery - ${comic.data.title}`}
+  ogImage={new URL(og.src, Astro.site).href}
+  alt={comic.data.alt}
+  description={comicDescription(comic)}
+>
+  <ComicNavigation
+    prev={prev}
+    next={next}
+    first={first}
+    last={last}
+    middle="random"
+    random={random}
+  />
+  <h1>{comic.data.title}</h1>
+
+  <Image
+    src={comic.data.image}
+    alt={comic.data.alt}
+    class="comic"
+    format="png"
+    priority
+  />
+  <p>
+    <em>
+      Posted: <time datetime={date}>{date}</time>
+    </em>
+  </p>
+  <Content />
+  <ComicNavigation
+    prev={prev}
+    next={next}
+    first={first}
+    last={last}
+    middle="archive"
+  />
+  <ComicExtraButtons />
+  {next && (
+    <>
+      <link slot="head" href={comicHref(next)} rel="prefetch" />
+      <link slot="head" href={next.data.image.src} rel="prefetch" as="image" />
+    </>
+  )}
+</SiteLayout>

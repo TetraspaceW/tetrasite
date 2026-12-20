@@ -1,5 +1,6 @@
 ---
 number: 15
+slug: monomania
 title: Monomania
 image: ./15-monomania.png
 alt: >-

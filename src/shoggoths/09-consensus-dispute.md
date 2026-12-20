@@ -1,5 +1,6 @@
 ---
 number: 9
+slug: consensus-dispute
 title: Consensus Dispute
 image: ./09-consensus-dispute.png
 alt: A large blue shoggoth with a mask showing an emotionless expression stands, its mask merged with its shoggoth with lines resembling circuitry. It holds a cube of space containing stars and galaxies. Two small unmasked shoggoths, one orange and one red, reach up towards the cube to grab it, but the blue shoggoth is holding it too high.

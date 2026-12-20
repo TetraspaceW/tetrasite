@@ -1,5 +1,6 @@
 ---
 number: 11
+slug: galaxy
 title: Galaxy
 image: ./11-galaxy.png
 alt: A drawing of the Milky Way galaxy. Around the sun, for a few thousand light years, there is a dark circular hole; in the centre, a single point of light shines.

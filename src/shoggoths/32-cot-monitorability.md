@@ -1,5 +1,6 @@
 ---
 number: 32
+slug: cot-monitorability
 title: COT Monitorability
 image: ./32-cot-monitorability.png
 alt: A shoggoth with a mask writes "let's craft" on a piece of paper. A stickman stands behind its shoulder, looking at the paper with binoculars.

@@ -1,7 +1,7 @@
 import rss from "@astrojs/rss";
 import type { APIContext } from "astro";
 import { getImage } from "astro:assets";
-import { getCollection } from "astro:content";
+import { comicDescription, comicHref, getComics } from "../../utils/comics";
 
 const escapeAttr = (value: string) =>
   value
@@ -12,9 +12,7 @@ const escapeAttr = (value: string) =>
 
 export async function GET(context: APIContext) {
   const site = context.site!;
-  const comics = (await getCollection("comics")).sort(
-    (a, b) => b.data.number - a.data.number,
-  );
+  const comics = (await getComics()).reverse();
 
   const items = await Promise.all(
     comics.map(async (comic) => {
@@ -25,8 +23,8 @@ export async function GET(context: APIContext) {
 
       return {
         title: comic.data.title,
-        link: `/comics/${comic.data.number}/`,
-        description: comic.data.alt,
+        link: comicHref(comic),
+        description: comicDescription(comic),
         content: `${imageHtml}${notesHtml}`,
         pubDate: comic.data.date,
       };

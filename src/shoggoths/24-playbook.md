@@ -1,5 +1,6 @@
 ---
 number: 24
+slug: playbook
 title: The Superintelligence's Playbook
 image: ./24-playbook.png
 alt: >-

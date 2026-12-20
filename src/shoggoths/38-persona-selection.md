@@ -1,5 +1,6 @@
 ---
 number: 38
+slug: persona-selection
 title: Persona Selection
 image: ./38-persona-selection.png
 alt: >-

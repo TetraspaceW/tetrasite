@@ -1,5 +1,6 @@
 ---
 number: 7
+slug: dont-build-it
 title: Don't Build It
 image: ./07-dont-build-it.png
 alt: A grid of squares with geometric patterns in them, resembling summoning circles. From every summoning square but one, there are stickmen summoning a shoggoth. Most of the shoggoths have masks, some don't, and in one of the summoning squares a stickman is holding up a national flags. In the central summoning square, there is no shoggoth being summoned; instead, an orange stop button covers the circle. A stickman by the stopped circle puts their thumb up.

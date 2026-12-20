@@ -1,5 +1,6 @@
 ---
 number: 35
+slug: rome
 title: ROME
 image: ./35-rome.png
 alt: A red shoggoth with a green mask and a toga and laurel wreath (that is, dressed like an ancient Roman) holds a pickaxe over its head, mining a rock with the Bitcoin logo on it.

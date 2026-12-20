@@ -1,5 +1,6 @@
 ---
 number: 13
+slug: default-outcome
 title: Default Outcome
 image: ./13-default-outcome.png
 alt: Two planets, Earth and a red alien planet, with shoggoths emerging from them. Both planets are covered in lines depicting futuristic AI-built infrastructure. The shoggoths have abandoned their masks (Earth's with a smiling human face, the aliens' with a smiling alien face) on their home planets and are reaching towards each other through space.

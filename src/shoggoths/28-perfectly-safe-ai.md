@@ -1,5 +1,6 @@
 ---
 number: 28
+slug: perfectly-safe-ai
 title: Perfectly Safe AI with No Outputs
 image: ./28-perfectly-safe-ai.png
 alt: >-

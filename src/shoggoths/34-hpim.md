@@ -1,5 +1,6 @@
 ---
 number: 34
+slug: hpim
 title: Highly Persistent Internal Model
 image: ./34-hpim.png
 alt: A sleeping shoggoth, behind which is a stickman about to poke it with a pole with a thumbs-down at the end.

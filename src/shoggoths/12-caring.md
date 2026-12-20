@@ -1,5 +1,6 @@
 ---
 number: 12
+slug: caring
 title: Caring
 image: ./12-caring.png
 alt: >-

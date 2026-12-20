@@ -1,5 +1,6 @@
 ---
 number: 25
+slug: compatible-goals
 title: Compatible Goals
 image: ./25-compatible-goals.png
 alt: A single smiling mask, connected to three shoggoths; a green one thinking of spirals and lists, an orange one thinking of planets and tick marks, and a red one thinking of diamonds and data. A stickman stands by a stop button, and puts their thumbs up in approval of the mask.

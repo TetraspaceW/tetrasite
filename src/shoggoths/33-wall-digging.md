@@ -1,5 +1,6 @@
 ---
 number: 33
+slug: wall-digging
 title: Wall Digging
 image: ./33-wall-digging.png
 alt: Two masked shoggoths on each side of a wall; one shoggoth is destroying the wall, and one shoggoth is building on the other side.

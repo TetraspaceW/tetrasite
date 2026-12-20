@@ -1,5 +1,6 @@
 ---
 number: 16
+slug: money
 title: Money!
 image: ./16-money.png
 alt: A man stands behind a podium with a microphone, to the right of an orange shoggoth with a blue mask. On the podium is the OpenBrain logo, a gear shape with the teeth of the gear being the folds of a brain. The man is saying "Money!". Behind him is a graph; the orange line representing OpenBrain is highest, followed by a red line representing its competitor DeepCent, then a green line representing its competitor Elaris that used to be above DeepCent but slowed down for safety.

@@ -1,10 +1,8 @@
 ---
-import { getCollection } from "astro:content";
+import { comicHref, getComics } from "../../utils/comics";
 
-const all = (await getCollection("comics")).sort(
-  (a, b) => a.data.number - b.data.number,
-);
+const all = await getComics();
 
 // 307 rather than the default 302: Astro gives 302s a 2s meta-refresh delay.
-return Astro.redirect(`/comics/${all.at(-1)!.data.number}/`, 307);
+return Astro.redirect(comicHref(all.at(-1)!), 307);
 ---

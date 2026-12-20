@@ -1,5 +1,6 @@
 ---
 number: 4
+slug: optimisation
 title: Optimization
 image: ./04-optimisation.png
 alt: A grey funnel gets narrower from the left to the right. On the open left hand side, there is a picture of the Earth, surrounded by cells and DNA strands, representing evolution. In the centre of the funnel, there is a city, with a space-needle like tower in the centre, two planes flying past, and five humans working in the city; two are building a masked shoggoth. On the right hand side of the funnel, it comes to a narrow point, at the end of which is a paperclip. The paperclip is surrounded by wiry tentacles, squeezing the end of the funnel so it's narrow around the paperclip. On the right hand side outside of the funnel are the other goals that were not met - various geometric shapes representing alien goals, and one picture of a human, an alien and a shoggoth holding hands representing a good future which was not attained.

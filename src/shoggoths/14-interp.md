@@ -1,5 +1,6 @@
 ---
 number: 14
+slug: interp
 title: Interp
 image: ./14-interp.png
 alt: A shoggoth is being inspected by two scientists. One tentacle with a smiling mask offers a microscope to a scientist; another offers a magnifying glass; and a third tentacle pulls out a small piece of shoggoth to use as a model organism.

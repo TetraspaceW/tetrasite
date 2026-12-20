@@ -1,5 +1,6 @@
 ---
 number: 27
+slug: sandbox
 title: Sandbox
 image: ./27-sandbox.png
 alt: Two boxes, with the logos of OpenBrain (a gear with the teeth of the gear resembling the folds of a brain) and Elaris Labs (a circle being opened by two hands with rays emitting), parodying OpenAI and Anthropic respectively. Shoggoths are breaking out of both of the boxes.

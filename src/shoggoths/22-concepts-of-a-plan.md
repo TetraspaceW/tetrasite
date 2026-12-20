@@ -1,5 +1,6 @@
 ---
 number: 22
+slug: concepts-of-a-plan
 title: Concepts of a Plan
 image: ./22-concepts-of-a-plan.png
 alt: An orange shoggoth presents a complicated plan on a blueprint to two humans and two smaller orange shoggoths. The plan contains mathematical equations and diagrams of unclear meaning. One human is scratching their chin.
